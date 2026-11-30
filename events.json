@@ -1,4 +1,161 @@
 {
-  "updated": "",
-  "events": []
+  "updated": "2026-11-30",
+  "events": [
+    {
+      "id": "kh2026-christmas",
+      "name": "高雄聖誕生活節",
+      "start": "2026-11-13",
+      "end": "2026-12-27",
+      "hours": "",
+      "district": "新興區",
+      "venue": "中央公園",
+      "fee": "依公告",
+      "type": "節慶",
+      "source": "https://khh.travel/zh-tw/event/calendardetail/8235/"
+    },
+    {
+      "id": "kh2026-open",
+      "name": "OPEN!夢想音樂節",
+      "start": "2026-12-04",
+      "end": "2026-12-05",
+      "hours": "",
+      "district": "前鎮區",
+      "venue": "夢時代時代大道",
+      "fee": "依公告",
+      "type": "音樂",
+      "source": "https://khh.travel/zh-tw/event/calendardetail/8041/"
+    },
+    {
+      "id": "kh2026-tree",
+      "name": "小樹市集in高雄",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "hours": "",
+      "district": "",
+      "venue": "地點依公告",
+      "fee": "依公告",
+      "type": "親子二手市集",
+      "source": "https://kcginfo.kcg.gov.tw/pda/active_content.aspx?s=9CF4A763AF003B88"
+    },
+    {
+      "id": "kh2026-sake",
+      "name": "下酒祭 FEAT.日本",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "hours": "15:00–22:00",
+      "district": "鹽埕區",
+      "venue": "高雄流行音樂中心",
+      "fee": "依公告",
+      "type": "美食音樂市集",
+      "source": "https://khh.travel/zh-tw/event/calendardetail/8169/"
+    },
+    {
+      "id": "kh2026-aaa",
+      "name": "Asia Artist Awards",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "hours": "",
+      "district": "左營區",
+      "venue": "高雄國家體育場",
+      "fee": "售票",
+      "type": "演出",
+      "source": "https://khh.travel/zh-tw/event/calendardetail/7689/"
+    },
+    {
+      "id": "kh2026-kahuzas",
+      "name": "Kahuzas 嘎呼拉斯音樂節",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "hours": "",
+      "district": "六龜區",
+      "venue": "寶來國中操場",
+      "fee": "依公告",
+      "type": "音樂",
+      "source": "https://khh.travel/zh-tw/event/calendardetail/8248/"
+    },
+    {
+      "id": "kh2026-ffk",
+      "name": "駁二動漫祭 FFK19",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "hours": "10:30–17:00",
+      "district": "鹽埕區",
+      "venue": "駁二藝術特區",
+      "fee": "兩日票200元",
+      "type": "動漫展",
+      "source": "https://www.f-2.com.tw/activitys/2026-%E9%A7%81%E4%BA%8C%E5%8B%95%E6%BC%AB%E7%A5%AD%EF%BC%8D%E5%90%8C%E4%BA%BA%E8%AA%8C%E5%89%B5%E4%BD%9C%E5%B1%95/"
+    },
+    {
+      "id": "kh2026-stu",
+      "name": "樹德科技大學復古市集",
+      "start": "2026-12-08",
+      "end": "2026-12-10",
+      "hours": "",
+      "district": "燕巢區",
+      "venue": "樹德科技大學",
+      "fee": "依公告",
+      "type": "復古二手市集",
+      "source": "https://17847market.com.tw/%E3%80%90%E9%AB%98%E9%9B%84%E3%80%91-12-812-10-%E6%A8%B9%E5%BE%B7%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8%E5%BE%A9%E5%8F%A4%E5%B8%82%E9%9B%86/"
+    },
+    {
+      "id": "kh2026-gold",
+      "name": "高雄聖誕黃金周",
+      "start": "2026-12-19",
+      "end": "2026-12-27",
+      "hours": "",
+      "district": "新興區",
+      "venue": "中央公園周邊",
+      "fee": "依公告",
+      "type": "節慶市集",
+      "source": "https://www.kcg.gov.tw/News_Content.aspx?n=F29A02A9D36C47F0&s=AE5347D8D2F41A00"
+    },
+    {
+      "id": "kh2026-joy1",
+      "name": "樂居市集・小島聚會",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "hours": "",
+      "district": "新興區",
+      "venue": "美麗島商場BC區",
+      "fee": "依公告",
+      "type": "特色市集",
+      "source": "https://linkgoods.com/thejoymarket"
+    },
+    {
+      "id": "kh2026-joy2",
+      "name": "樂居市集・小駅聚會",
+      "start": "2026-12-25",
+      "end": "2026-12-27",
+      "hours": "",
+      "district": "三民區",
+      "venue": "高雄火車站",
+      "fee": "依公告",
+      "type": "特色市集",
+      "source": "https://linkgoods.com/thejoymarket"
+    },
+    {
+      "id": "kh2026-kmc",
+      "name": "高流聖誕市集",
+      "start": "2026-12-25",
+      "end": "2026-12-27",
+      "hours": "",
+      "district": "",
+      "venue": "高雄流行音樂中心",
+      "fee": "依公告",
+      "type": "聖誕市集",
+      "source": "https://khh.travel/zh-tw/event/calendardetail/8188/"
+    },
+    {
+      "id": "kh2026-eslite",
+      "name": "誠品禮物市集・貓步漫遊",
+      "start": "2026-12-03",
+      "end": "2026-12-27",
+      "hours": "",
+      "district": "鼓山區",
+      "venue": "誠品生活義享店",
+      "fee": "依公告",
+      "type": "文創市集",
+      "source": "https://www.accupass.com/search?q=%E5%B8%82%E9%9B%86%E8%A1%A8%E6%BC%94"
+    }
+  ]
 }
