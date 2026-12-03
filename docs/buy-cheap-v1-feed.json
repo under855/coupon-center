@@ -3,389 +3,99 @@
   "isStaging": true,
   "capturedOn": "2026-12-03",
   "productPrices": [
-    {
-      "id": "px-25973",
-      "productGroup": "spring-camellia",
-      "comparisonKey": "spring-camellia-110x12",
-      "name": "春風山茶花柔韌感抽取式衛生紙",
-      "brand": "春風",
-      "merchant": "全聯全電商",
-      "merchantSku": "25973",
-      "channel": "online",
-      "region": "台灣",
-      "store": null,
-      "pack": {
-        "sheetsPerPack": 110,
-        "packs": 12
-      },
-      "price": 147,
-      "currency": "TWD",
-      "merchantReferencePrice": 195,
-      "pricePer100Sheets": 11.14,
-      "shipping": {
-        "singleOrder": 80,
-        "freeFrom": 399
-      },
-      "singleOrderTotal": 227,
-      "promotion": {
-        "type": "direct_sale",
-        "start": null,
-        "end": null,
-        "conditions": [],
-        "requiresCoupon": false
-      },
-      "availability": "in_stock_online",
-      "checked": "2026-12-03T21:33:47+08:00",
-      "evidence": "live_public_product_page",
-      "source": "https://pxbox.es.pxmart.com.tw/product/25973"
-    },
-    {
-      "id": "pc-DAAG4S-A90091Z33",
-      "productGroup": "spring-camellia",
-      "comparisonKey": "spring-camellia-110x12",
-      "name": "春風山茶花柔韌感抽取式衛生紙",
-      "brand": "春風",
-      "merchant": "PChome 24h購物",
-      "merchantSku": "DAAG4S-A90091Z33",
-      "channel": "online",
-      "region": "台灣",
-      "store": null,
-      "pack": {
-        "sheetsPerPack": 110,
-        "packs": 12
-      },
-      "price": 165,
-      "currency": "TWD",
-      "merchantReferencePrice": 239,
-      "pricePer100Sheets": 12.5,
-      "shipping": {
-        "singleOrder": null,
-        "freeFrom": 490
-      },
-      "singleOrderTotal": null,
-      "promotion": {
-        "type": "direct_sale",
-        "start": null,
-        "end": null,
-        "conditions": [],
-        "requiresCoupon": false
-      },
-      "availability": "in_stock_online",
-      "checked": "2026-12-03T21:33:47+08:00",
-      "evidence": "live_public_product_page",
-      "source": "https://24h.pchome.com.tw/prod/DAAG4S-A90091Z33"
-    },
-    {
-      "id": "pc-DAAG8M-A900F1TE8",
-      "productGroup": "spring-camellia",
-      "comparisonKey": "spring-camellia-110x24",
-      "name": "春風山茶花柔韌感抽取式衛生紙",
-      "brand": "春風",
-      "merchant": "PChome 24h購物",
-      "merchantSku": "DAAG8M-A900F1TE8",
-      "channel": "online",
-      "region": "台灣",
-      "store": null,
-      "pack": {
-        "sheetsPerPack": 110,
-        "packs": 24
-      },
-      "price": 419,
-      "currency": "TWD",
-      "merchantReferencePrice": 599,
-      "pricePer100Sheets": 15.87,
-      "shipping": {
-        "singleOrder": null,
-        "freeFrom": null
-      },
-      "singleOrderTotal": null,
-      "promotion": {
-        "type": "direct_sale",
-        "start": null,
-        "end": null,
-        "conditions": [],
-        "requiresCoupon": false
-      },
-      "availability": "in_stock_online",
-      "checked": "2026-12-03T21:33:47+08:00",
-      "evidence": "live_public_product_page",
-      "source": "https://24h.pchome.com.tw/prod/DAAG8M-A900F1TE8"
-    },
-    {
-      "id": "pc-DAAG0W-A90091Z2L",
-      "productGroup": "spring-camellia",
-      "comparisonKey": "spring-camellia-110x72",
-      "name": "春風山茶花柔韌感抽取式衛生紙",
-      "brand": "春風",
-      "merchant": "PChome 24h購物",
-      "merchantSku": "DAAG0W-A90091Z2L",
-      "channel": "online",
-      "region": "台灣",
-      "store": null,
-      "pack": {
-        "sheetsPerPack": 110,
-        "packs": 72
-      },
-      "price": 999,
-      "currency": "TWD",
-      "merchantReferencePrice": 1299,
-      "pricePer100Sheets": 12.61,
-      "shipping": {
-        "singleOrder": 0,
-        "freeFrom": 490
-      },
-      "singleOrderTotal": 999,
-      "promotion": {
-        "type": "direct_sale",
-        "start": null,
-        "end": null,
-        "conditions": [],
-        "requiresCoupon": false
-      },
-      "availability": "in_stock_online",
-      "checked": "2026-12-03T21:33:47+08:00",
-      "evidence": "live_public_product_page",
-      "source": "https://24h.pchome.com.tw/prod/DAAG0W-A90091Z2L"
-    },
-    {
-      "id": "px-25890",
-      "productGroup": "spring-fine",
-      "comparisonKey": "spring-fine-110x10",
-      "name": "春風柔韌細緻抽取式衛生紙",
-      "brand": "春風",
-      "merchant": "全聯全電商",
-      "merchantSku": "25890",
-      "channel": "online",
-      "region": "台灣",
-      "store": null,
-      "pack": {
-        "sheetsPerPack": 110,
-        "packs": 10
-      },
-      "price": 149,
-      "currency": "TWD",
-      "merchantReferencePrice": 169,
-      "pricePer100Sheets": 13.55,
-      "shipping": {
-        "singleOrder": 80,
-        "freeFrom": 399
-      },
-      "singleOrderTotal": 229,
-      "promotion": {
-        "type": "direct_sale",
-        "start": null,
-        "end": null,
-        "conditions": [],
-        "requiresCoupon": false
-      },
-      "availability": "in_stock_online",
-      "checked": "2026-12-03T21:33:47+08:00",
-      "evidence": "live_public_product_page",
-      "source": "https://pxbox.es.pxmart.com.tw/product/25890"
-    },
-    {
-      "id": "pc-DAAG4E-A900H8615",
-      "productGroup": "spring-fine",
-      "comparisonKey": "spring-fine-110x72",
-      "name": "春風柔韌細緻抽取式衛生紙",
-      "brand": "春風",
-      "merchant": "PChome 24h購物",
-      "merchantSku": "DAAG4E-A900H8615",
-      "channel": "online",
-      "region": "台灣",
-      "store": null,
-      "pack": {
-        "sheetsPerPack": 110,
-        "packs": 72
-      },
-      "price": 1050,
-      "currency": "TWD",
-      "merchantReferencePrice": null,
-      "pricePer100Sheets": 13.26,
-      "shipping": {
-        "singleOrder": null,
-        "freeFrom": null
-      },
-      "singleOrderTotal": null,
-      "promotion": {
-        "type": "price_only",
-        "start": null,
-        "end": null,
-        "conditions": [],
-        "requiresCoupon": false
-      },
-      "availability": "in_stock_online",
-      "checked": "2026-12-03T21:33:47+08:00",
-      "evidence": "live_public_product_page",
-      "source": "https://24h.pchome.com.tw/prod/DAAG4E-A900H8615"
-    },
-    {
-      "id": "px-10314",
-      "productGroup": "orange-house-degrease-dish-refill",
-      "comparisonKey": "orange-house-degrease-dish-refill-500ml",
-      "name": "橘子工坊去油淨味碗盤洗滌液補充包",
-      "brand": "橘子工坊",
-      "merchant": "全聯全電商",
-      "merchantSku": "10314",
-      "channel": "online",
-      "region": "台灣",
-      "store": null,
-      "pack": {
-        "milliliters": 500,
-        "packs": 1
-      },
-      "price": 139,
-      "currency": "TWD",
-      "merchantReferencePrice": 165,
-      "pricePer100Milliliters": 27.8,
-      "shipping": {
-        "singleOrder": 80,
-        "freeFrom": 399
-      },
-      "singleOrderTotal": 219,
-      "promotion": {
-        "type": "direct_sale",
-        "start": null,
-        "end": null,
-        "conditions": [],
-        "requiresCoupon": false
-      },
-      "availability": "in_stock_online",
-      "checked": "2026-12-03T21:34:56+08:00",
-      "evidence": "live_public_product_page",
-      "source": "https://pxbox.es.pxmart.com.tw/product/10314"
-    }
+    {"id":"px-25973","productGroup":"spring-camellia","comparisonKey":"spring-camellia-110x12","name":"春風山茶花柔韌感抽取式衛生紙","brand":"春風","merchant":"全聯全電商","merchantSku":"25973","channel":"online","region":"台灣","store":null,"pack":{"sheetsPerPack":110,"packs":12},"price":147,"currency":"TWD","merchantReferencePrice":195,"pricePer100Sheets":11.14,"shipping":{"singleOrder":80,"freeFrom":399,"display":"另加運費 80 元（滿 399 元免運門檻，依配送條件）"},"singleOrderTotal":227,"promotion":{"type":"direct_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:33:47+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/25973","priceDisplay":"147 元｜另加運費 80 元（滿 399 元免運門檻，依配送條件）"},
+    {"id":"pc-DAAG4S-A90091Z33","productGroup":"spring-camellia","comparisonKey":"spring-camellia-110x12","name":"春風山茶花柔韌感抽取式衛生紙","brand":"春風","merchant":"PChome 24h購物","merchantSku":"DAAG4S-A90091Z33","channel":"online","region":"台灣","store":null,"pack":{"sheetsPerPack":110,"packs":12},"price":165,"currency":"TWD","merchantReferencePrice":239,"pricePer100Sheets":12.5,"shipping":{"singleOrder":null,"freeFrom":490,"display":"運費未確認（滿 490 元免運門檻，依配送條件）"},"singleOrderTotal":null,"promotion":{"type":"direct_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:33:47+08:00","evidence":"live_public_product_page","source":"https://24h.pchome.com.tw/prod/DAAG4S-A90091Z33","priceDisplay":"165 元｜運費未確認（滿 490 元免運門檻，依配送條件）"},
+    {"id":"pc-DAAG8M-A900F1TE8","productGroup":"spring-camellia","comparisonKey":"spring-camellia-110x24","name":"春風山茶花柔韌感抽取式衛生紙","brand":"春風","merchant":"PChome 24h購物","merchantSku":"DAAG8M-A900F1TE8","channel":"online","region":"台灣","store":null,"pack":{"sheetsPerPack":110,"packs":24},"price":419,"currency":"TWD","merchantReferencePrice":599,"pricePer100Sheets":15.87,"shipping":{"singleOrder":null,"freeFrom":null,"display":"運費未確認"},"singleOrderTotal":null,"promotion":{"type":"direct_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:33:47+08:00","evidence":"live_public_product_page","source":"https://24h.pchome.com.tw/prod/DAAG8M-A900F1TE8","priceDisplay":"419 元｜運費未確認"},
+    {"id":"pc-DAAG0W-A90091Z2L","productGroup":"spring-camellia","comparisonKey":"spring-camellia-110x72","name":"春風山茶花柔韌感抽取式衛生紙","brand":"春風","merchant":"PChome 24h購物","merchantSku":"DAAG0W-A90091Z2L","channel":"online","region":"台灣","store":null,"pack":{"sheetsPerPack":110,"packs":72},"price":999,"currency":"TWD","merchantReferencePrice":1299,"pricePer100Sheets":12.61,"shipping":{"singleOrder":0,"freeFrom":490,"display":"免運（滿 490 元免運門檻，依配送條件）"},"singleOrderTotal":999,"promotion":{"type":"direct_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:33:47+08:00","evidence":"live_public_product_page","source":"https://24h.pchome.com.tw/prod/DAAG0W-A90091Z2L","priceDisplay":"999 元｜免運（滿 490 元免運門檻，依配送條件）"},
+    {"id":"px-25890","productGroup":"spring-fine","comparisonKey":"spring-fine-110x10","name":"春風柔韌細緻抽取式衛生紙","brand":"春風","merchant":"全聯全電商","merchantSku":"25890","channel":"online","region":"台灣","store":null,"pack":{"sheetsPerPack":110,"packs":10},"price":149,"currency":"TWD","merchantReferencePrice":169,"pricePer100Sheets":13.55,"shipping":{"singleOrder":80,"freeFrom":399,"display":"另加運費 80 元（滿 399 元免運門檻，依配送條件）"},"singleOrderTotal":229,"promotion":{"type":"direct_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:33:47+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/25890","priceDisplay":"149 元｜另加運費 80 元（滿 399 元免運門檻，依配送條件）"},
+    {"id":"pc-DAAG4E-A900H8615","productGroup":"spring-fine","comparisonKey":"spring-fine-110x72","name":"春風柔韌細緻抽取式衛生紙","brand":"春風","merchant":"PChome 24h購物","merchantSku":"DAAG4E-A900H8615","channel":"online","region":"台灣","store":null,"pack":{"sheetsPerPack":110,"packs":72},"price":1050,"currency":"TWD","merchantReferencePrice":null,"pricePer100Sheets":13.26,"shipping":{"singleOrder":null,"freeFrom":null,"display":"運費未確認"},"singleOrderTotal":null,"promotion":{"type":"price_only","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:33:47+08:00","evidence":"live_public_product_page","source":"https://24h.pchome.com.tw/prod/DAAG4E-A900H8615","priceDisplay":"1,050 元｜運費未確認"},
+    {"id":"px-10314","productGroup":"orange-house-degrease-dish-refill","comparisonKey":"orange-house-degrease-dish-refill-500ml","name":"橘子工坊去油淨味碗盤洗滌液補充包","brand":"橘子工坊","merchant":"全聯全電商","merchantSku":"10314","channel":"online","region":"台灣","store":null,"pack":{"milliliters":500,"packs":1},"price":139,"currency":"TWD","merchantReferencePrice":165,"pricePer100Milliliters":27.8,"shipping":{"singleOrder":80,"freeFrom":399,"display":"另加運費 80 元（滿 399 元免運門檻，依配送條件）"},"singleOrderTotal":219,"promotion":{"type":"direct_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:34:56+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/10314","priceDisplay":"139 元｜另加運費 80 元（滿 399 元免運門檻，依配送條件）"},
+    {"id":"pc-DAAG6X-A900F4BZ1","productGroup":"pc-DAAG6X-A900F4BZ1","comparisonKey":"pc-DAAG6X-A900F4BZ1","category":"online_deals","department":"紙品","name":"Kleenex 舒潔 棉柔舒適抽取衛生紙(100抽x12包/串)","brand":"Kleenex","merchant":"PChome 24h購物","merchantSku":"DAAG6X-A900F4BZ1","channel":"online","region":"台灣","store":null,"pack":null,"price":179,"currency":"TWD","merchantReferencePrice":null,"shipping":{"singleOrder":null,"freeFrom":490,"baseFeeBelowThreshold":null,"mode":"宅配","display":"運費未確認（滿 490 元免運門檻，依配送條件）"},"shippingEvidence":"可宅配到府，滿 $490 起免運","singleOrderTotal":null,"priceDisplay":"179 元｜運費未確認（滿 490 元免運門檻，依配送條件）","promotion":{"type":"price_only","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:42:51+08:00","evidence":"live_public_product_page","source":"https://24h.pchome.com.tw/prod/DAAG6X-A900F4BZ1"},
+    {"id":"pc-DAAG19-A900HI6DP","productGroup":"pc-DAAG19-A900HI6DP","comparisonKey":"pc-DAAG19-A900HI6DP","category":"online_deals","department":"紙品","name":"Kirkland 科克蘭  Signature三層抽取衛生紙120抽X24入","brand":"Kirkland","merchant":"PChome 24h購物","merchantSku":"DAAG19-A900HI6DP","channel":"online","region":"台灣","store":null,"pack":null,"price":549,"currency":"TWD","merchantReferencePrice":null,"shipping":{"singleOrder":0,"freeFrom":490,"baseFeeBelowThreshold":null,"mode":"宅配","display":"免運（滿 490 元免運門檻，依配送條件）"},"shippingEvidence":"可宅配到府，滿 $490 起免運","singleOrderTotal":549,"priceDisplay":"549 元｜免運（滿 490 元免運門檻，依配送條件）","promotion":{"type":"price_only","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:42:51+08:00","evidence":"live_public_product_page","source":"https://24h.pchome.com.tw/prod/DAAG19-A900HI6DP"},
+    {"id":"pc-DAAG0U-19009XSLX","productGroup":"pc-DAAG0U-19009XSLX","comparisonKey":"pc-DAAG0U-19009XSLX","category":"online_deals","department":"紙品","name":"五月花  厚棒抽取式衛生紙(90抽x10包x3串)","brand":"五月花","merchant":"PChome 24h購物","merchantSku":"DAAG0U-19009XSLX","channel":"online","region":"台灣","store":null,"pack":null,"price":669,"currency":"TWD","merchantReferencePrice":null,"shipping":{"singleOrder":0,"freeFrom":490,"baseFeeBelowThreshold":null,"mode":"宅配","display":"免運（滿 490 元免運門檻，依配送條件）"},"shippingEvidence":"可宅配到府，滿 $490 起免運","singleOrderTotal":669,"priceDisplay":"669 元｜免運（滿 490 元免運門檻，依配送條件）","promotion":{"type":"price_only","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:42:51+08:00","evidence":"live_public_product_page","source":"https://24h.pchome.com.tw/prod/DAAG0U-19009XSLX"},
+    {"id":"pc-DAAG0S-A900HEL7F","productGroup":"pc-DAAG0S-A900HEL7F","comparisonKey":"pc-DAAG0S-A900HEL7F","category":"online_deals","department":"紙品","name":"Kleenex 舒潔 棉柔厚韌三層抽取衛生紙 90抽x6包/串","brand":"Kleenex","merchant":"PChome 24h購物","merchantSku":"DAAG0S-A900HEL7F","channel":"online","region":"台灣","store":null,"pack":null,"price":109,"currency":"TWD","merchantReferencePrice":null,"shipping":{"singleOrder":null,"freeFrom":490,"baseFeeBelowThreshold":null,"mode":"宅配","display":"運費未確認（滿 490 元免運門檻，依配送條件）"},"shippingEvidence":"可宅配到府，滿 $490 起免運","singleOrderTotal":null,"priceDisplay":"109 元｜運費未確認（滿 490 元免運門檻，依配送條件）","promotion":{"type":"price_only","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:42:51+08:00","evidence":"live_public_product_page","source":"https://24h.pchome.com.tw/prod/DAAG0S-A900HEL7F"},
+    {"id":"pc-DAAG4A-A9005XWR9","productGroup":"pc-DAAG4A-A9005XWR9","comparisonKey":"pc-DAAG4A-A9005XWR9","category":"online_deals","department":"紙品","name":"Kleenex 舒潔  平版式衛生紙(300抽x6包/串)","brand":"Kleenex","merchant":"PChome 24h購物","merchantSku":"DAAG4A-A9005XWR9","channel":"online","region":"台灣","store":null,"pack":null,"price":142,"currency":"TWD","merchantReferencePrice":null,"shipping":{"singleOrder":null,"freeFrom":490,"baseFeeBelowThreshold":null,"mode":"宅配","display":"運費未確認（滿 490 元免運門檻，依配送條件）"},"shippingEvidence":"可宅配到府，滿 $490 起免運","singleOrderTotal":null,"priceDisplay":"142 元｜運費未確認（滿 490 元免運門檻，依配送條件）","promotion":{"type":"price_only","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:42:50+08:00","evidence":"live_public_product_page","source":"https://24h.pchome.com.tw/prod/DAAG4A-A9005XWR9"},
+    {"id":"pc-DAAG4S-A90091Z3D","productGroup":"spring-fine","comparisonKey":"spring-fine-110x12","category":"online_deals","department":"紙品","name":"SILLACE 春風 柔韌細緻抽取式衛生紙(110抽x12包/串)","brand":"SILLACE","merchant":"PChome 24h購物","merchantSku":"DAAG4S-A90091Z3D","channel":"online","region":"台灣","store":null,"pack":null,"price":165,"currency":"TWD","merchantReferencePrice":null,"shipping":{"singleOrder":null,"freeFrom":490,"baseFeeBelowThreshold":null,"mode":"宅配","display":"運費未確認（滿 490 元免運門檻，依配送條件）"},"shippingEvidence":"可宅配到府，滿 $490 起免運","singleOrderTotal":null,"priceDisplay":"165 元｜運費未確認（滿 490 元免運門檻，依配送條件）","promotion":{"type":"price_only","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:42:54+08:00","evidence":"live_public_product_page","source":"https://24h.pchome.com.tw/prod/DAAG4S-A90091Z3D"},
+    {"id":"pc-DAAK0O-A900HSWGW","productGroup":"pc-DAAK0O-A900HSWGW","comparisonKey":"pc-DAAK0O-A900HSWGW","category":"online_deals","department":"洗衣","name":"白蘭 含熊寶貝馨香精華超濃縮洗衣精補充包_箱購1.6kgx6(多款任選)","brand":"白蘭","merchant":"PChome 24h購物","merchantSku":"DAAK0O-A900HSWGW","channel":"online","region":"台灣","store":null,"pack":null,"price":479,"currency":"TWD","merchantReferencePrice":null,"shipping":{"singleOrder":null,"freeFrom":490,"baseFeeBelowThreshold":null,"mode":"宅配","display":"運費未確認（滿 490 元免運門檻，依配送條件）"},"shippingEvidence":"可宅配到府，滿 $490 起免運","singleOrderTotal":null,"priceDisplay":"479 元｜運費未確認（滿 490 元免運門檻，依配送條件）","promotion":{"type":"price_only","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:42:54+08:00","evidence":"live_public_product_page","source":"https://24h.pchome.com.tw/prod/DAAK0O-A900HSWGW"},
+    {"id":"px-19619","productGroup":"px-19619","comparisonKey":"px-19619","category":"online_deals","department":"紙品","name":"【春風】SILLACE頂級厚手3層絲柔抽取式衛生紙 (120抽x12包x6串)","brand":"春風","merchant":"全聯全電商","merchantSku":"19619","channel":"online","region":"台灣","store":null,"pack":null,"price":1092,"currency":"TWD","merchantReferencePrice":1554,"shipping":{"singleOrder":0,"freeFrom":null,"baseFeeBelowThreshold":null,"mode":"宅配","display":"免運"},"shippingEvidence":"宅配 免運費","singleOrderTotal":1092,"priceDisplay":"1,092 元｜免運","promotion":{"type":"merchant_displayed_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:04+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/19619"},
+    {"id":"px-891610","productGroup":"px-891610","comparisonKey":"px-891610","category":"online_deals","department":"紙品","name":"【PREMIER 貝米爾】細緻棉柔三層抽取式花紋衛生紙(120抽*24包)","brand":"PREMIER 貝米爾","merchant":"全聯全電商","merchantSku":"891610","channel":"online","region":"台灣","store":null,"pack":{"sheetsPerPack":120,"packs":24},"price":339,"currency":"TWD","merchantReferencePrice":null,"shipping":{"singleOrder":80,"freeFrom":399,"baseFeeBelowThreshold":80,"mode":"宅配","display":"另加運費 80 元（滿 399 元免運門檻，依配送條件）"},"shippingEvidence":"快配商品 消費滿$399(含以上)免運費，未滿運費$80","singleOrderTotal":419,"priceDisplay":"339 元｜另加運費 80 元（滿 399 元免運門檻，依配送條件）","promotion":{"type":"price_only","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:04+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/891610","pricePer100Sheets":11.77},
+    {"id":"px-884050","productGroup":"px-884050","comparisonKey":"px-884050","category":"online_deals","department":"紙品","name":"【PASEO】4層奢華厚韌萬用掛抽式衛生紙(300抽x10袋)","brand":"PASEO","merchant":"全聯全電商","merchantSku":"884050","channel":"online","region":"台灣","store":null,"pack":null,"price":690,"currency":"TWD","merchantReferencePrice":1890,"shipping":{"singleOrder":0,"freeFrom":null,"baseFeeBelowThreshold":null,"mode":"宅配","display":"免運"},"shippingEvidence":"宅配 免運費","singleOrderTotal":690,"priceDisplay":"690 元｜免運","promotion":{"type":"merchant_displayed_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:04+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/884050"},
+    {"id":"px-876871","productGroup":"px-876871","comparisonKey":"px-876871","category":"online_deals","department":"紙品","name":"【PASEO】4層頂極舒柔抽取衛生紙(90抽*10包)","brand":"PASEO","merchant":"全聯全電商","merchantSku":"876871","channel":"online","region":"台灣","store":null,"pack":{"sheetsPerPack":90,"packs":10},"price":184,"currency":"TWD","merchantReferencePrice":305,"shipping":{"singleOrder":80,"freeFrom":399,"baseFeeBelowThreshold":80,"mode":"宅配","display":"另加運費 80 元（滿 399 元免運門檻，依配送條件）"},"shippingEvidence":"快配商品 消費滿$399(含以上)免運費，未滿運費$80","singleOrderTotal":264,"priceDisplay":"184 元｜另加運費 80 元（滿 399 元免運門檻，依配送條件）","promotion":{"type":"merchant_displayed_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:04+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/876871","pricePer100Sheets":20.44},
+    {"id":"px-830293","productGroup":"deyi-3-100-24","comparisonKey":"deyi-3-100-24","category":"online_deals","department":"紙品","name":"【得意】3層抽取式衛生紙(100抽*24包)","brand":"得意","merchant":"全聯全電商","merchantSku":"830293","channel":"online","region":"台灣","store":null,"pack":{"sheetsPerPack":100,"packs":24},"price":329,"currency":"TWD","merchantReferencePrice":399,"shipping":{"singleOrder":80,"freeFrom":399,"baseFeeBelowThreshold":80,"mode":"宅配","display":"另加運費 80 元（滿 399 元免運門檻，依配送條件）"},"shippingEvidence":"快配商品 消費滿$399(含以上)免運費，未滿運費$80","singleOrderTotal":409,"priceDisplay":"329 元｜另加運費 80 元（滿 399 元免運門檻，依配送條件）","promotion":{"type":"merchant_displayed_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:04+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/830293","pricePer100Sheets":13.71},
+    {"id":"px-830271","productGroup":"px-830271","comparisonKey":"px-830271","category":"online_deals","department":"紙品","name":"【舒潔】緻柔厚韌三層抽取衛生紙(100抽*12入)","brand":"舒潔","merchant":"全聯全電商","merchantSku":"830271","channel":"online","region":"台灣","store":null,"pack":{"sheetsPerPack":100,"packs":12},"price":199,"currency":"TWD","merchantReferencePrice":299,"shipping":{"singleOrder":80,"freeFrom":399,"baseFeeBelowThreshold":80,"mode":"宅配","display":"另加運費 80 元（滿 399 元免運門檻，依配送條件）"},"shippingEvidence":"快配商品 消費滿$399(含以上)免運費，未滿運費$80","singleOrderTotal":279,"priceDisplay":"199 元｜另加運費 80 元（滿 399 元免運門檻，依配送條件）","promotion":{"type":"merchant_displayed_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:06+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/830271","pricePer100Sheets":16.58},
+    {"id":"px-820723","productGroup":"vinda-3-110-24","comparisonKey":"vinda-3-110-24","category":"online_deals","department":"紙品","name":"【Vinda 維達】韌式滑感3層抽取式衛生紙(110抽*24包)","brand":"Vinda 維達","merchant":"全聯全電商","merchantSku":"820723","channel":"online","region":"台灣","store":null,"pack":{"sheetsPerPack":110,"packs":24},"price":359,"currency":"TWD","merchantReferencePrice":676,"shipping":{"singleOrder":80,"freeFrom":399,"baseFeeBelowThreshold":80,"mode":"宅配","display":"另加運費 80 元（滿 399 元免運門檻，依配送條件）"},"shippingEvidence":"快配商品 消費滿$399(含以上)免運費，未滿運費$80","singleOrderTotal":439,"priceDisplay":"359 元｜另加運費 80 元（滿 399 元免運門檻，依配送條件）","promotion":{"type":"merchant_displayed_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:06+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/820723","pricePer100Sheets":13.6},
+    {"id":"px-751954","productGroup":"px-751954","comparisonKey":"px-751954","category":"online_deals","department":"紙品","name":"【PASEO】4層頂極舒柔抽取衛生紙 (90抽x10包x6串)","brand":"PASEO","merchant":"全聯全電商","merchantSku":"751954","channel":"online","region":"台灣","store":null,"pack":null,"price":1039,"currency":"TWD","merchantReferencePrice":1139,"shipping":{"singleOrder":0,"freeFrom":null,"baseFeeBelowThreshold":null,"mode":"宅配","display":"免運"},"shippingEvidence":"宅配 免運費","singleOrderTotal":1039,"priceDisplay":"1,039 元｜免運","promotion":{"type":"merchant_displayed_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:06+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/751954"},
+    {"id":"px-16534","productGroup":"px-16534","comparisonKey":"px-16534","category":"online_deals","department":"洗衣","name":"【古寶無患子】橘油濃縮洗衣精補充包-極淨去汙 1600mlx10包","brand":"古寶無患子","merchant":"全聯全電商","merchantSku":"16534","channel":"online","region":"台灣","store":null,"pack":null,"price":840,"currency":"TWD","merchantReferencePrice":1690,"shipping":{"singleOrder":0,"freeFrom":null,"baseFeeBelowThreshold":null,"mode":"宅配","display":"免運"},"shippingEvidence":"宅配 免運費","singleOrderTotal":840,"priceDisplay":"840 元｜免運","promotion":{"type":"merchant_displayed_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:06+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/16534"},
+    {"id":"px-1018145","productGroup":"px-1018145","comparisonKey":"px-1018145","category":"online_deals","department":"洗衣","name":"【Vanish 漬無蹤】新一代碧蓮 金裝版衣物去漬凝膠(200ml x2)","brand":"Vanish 漬無蹤","merchant":"全聯全電商","merchantSku":"1018145","channel":"online","region":"台灣","store":null,"pack":{"milliliters":200,"packs":2},"price":474,"currency":"TWD","merchantReferencePrice":499,"shipping":{"singleOrder":null,"freeFrom":null,"baseFeeBelowThreshold":null,"mode":"宅配","display":"運費未確認"},"shippingEvidence":null,"singleOrderTotal":null,"priceDisplay":"474 元｜運費未確認","promotion":{"type":"merchant_displayed_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:06+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/1018145","pricePer100Milliliters":118.5},
+    {"id":"px-1012343","productGroup":"px-1012343","comparisonKey":"px-1012343","category":"online_deals","department":"洗衣","name":"【ARIEL】抗菌洗衣精/洗衣液補充包-抗菌除蹣 1690gx6包","brand":"ARIEL","merchant":"全聯全電商","merchantSku":"1012343","channel":"online","region":"台灣","store":null,"pack":null,"price":1049,"currency":"TWD","merchantReferencePrice":1884,"shipping":{"singleOrder":0,"freeFrom":null,"baseFeeBelowThreshold":null,"mode":"宅配","display":"免運"},"shippingEvidence":"宅配 免運費","singleOrderTotal":1049,"priceDisplay":"1,049 元｜免運","promotion":{"type":"merchant_displayed_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:08+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/1012343"},
+    {"id":"px-1012342","productGroup":"px-1012342","comparisonKey":"px-1012342","category":"online_deals","department":"洗衣","name":"【ARIEL】抗菌洗衣精/洗衣液-抗菌除蹣 800gx12瓶","brand":"ARIEL","merchant":"全聯全電商","merchantSku":"1012342","channel":"online","region":"台灣","store":null,"pack":null,"price":1521,"currency":"TWD","merchantReferencePrice":2472,"shipping":{"singleOrder":0,"freeFrom":null,"baseFeeBelowThreshold":null,"mode":"宅配","display":"免運"},"shippingEvidence":"宅配 免運費","singleOrderTotal":1521,"priceDisplay":"1,521 元｜免運","promotion":{"type":"merchant_displayed_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:08+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/1012342"},
+    {"id":"px-1010764","productGroup":"px-1010764","comparisonKey":"px-1010764","category":"online_deals","department":"洗衣","name":"【綠綠好日】衣物去漬噴霧(一入)","brand":"綠綠好日","merchant":"全聯全電商","merchantSku":"1010764","channel":"online","region":"台灣","store":null,"pack":null,"price":237,"currency":"TWD","merchantReferencePrice":249,"shipping":{"singleOrder":null,"freeFrom":null,"baseFeeBelowThreshold":null,"mode":"宅配","display":"運費未確認"},"shippingEvidence":null,"singleOrderTotal":null,"priceDisplay":"237 元｜運費未確認","promotion":{"type":"merchant_displayed_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:08+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/1010764"},
+    {"id":"px-1001409","productGroup":"px-1001409","comparisonKey":"px-1001409","category":"online_deals","department":"洗衣","name":"【Vanish 漬無蹤】碧蓮新一代去漬凝膠金裝版(200ml x 8入)","brand":"Vanish 漬無蹤","merchant":"全聯全電商","merchantSku":"1001409","channel":"online","region":"台灣","store":null,"pack":{"milliliters":200,"packs":8},"price":1740,"currency":"TWD","merchantReferencePrice":1832,"shipping":{"singleOrder":null,"freeFrom":null,"baseFeeBelowThreshold":null,"mode":"宅配","display":"運費未確認"},"shippingEvidence":null,"singleOrderTotal":null,"priceDisplay":"1,740 元｜運費未確認","promotion":{"type":"merchant_displayed_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:17+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/1001409","pricePer100Milliliters":108.75},
+    {"id":"px-1000116","productGroup":"px-1000116","comparisonKey":"px-1000116","category":"online_deals","department":"洗衣","name":"【橘子工坊】天然濃縮制菌雙酵洗衣精補充包(1500ml*2包)","brand":"橘子工坊","merchant":"全聯全電商","merchantSku":"1000116","channel":"online","region":"台灣","store":null,"pack":{"milliliters":1500,"packs":2},"price":379,"currency":"TWD","merchantReferencePrice":399,"shipping":{"singleOrder":null,"freeFrom":null,"baseFeeBelowThreshold":null,"mode":"宅配","display":"運費未確認"},"shippingEvidence":null,"singleOrderTotal":null,"priceDisplay":"379 元｜運費未確認","promotion":{"type":"merchant_displayed_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:17+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/1000116","pricePer100Milliliters":12.63},
+    {"id":"px-779084","productGroup":"px-779084","comparisonKey":"px-779084","category":"online_deals","department":"洗碗","name":"【德國dalli】青蘋果香超濃縮洗碗精1000mlx12瓶","brand":"德國dalli","merchant":"全聯全電商","merchantSku":"779084","channel":"online","region":"台灣","store":null,"pack":null,"price":1710,"currency":"TWD","merchantReferencePrice":3588,"shipping":{"singleOrder":0,"freeFrom":null,"baseFeeBelowThreshold":null,"mode":"宅配","display":"免運"},"shippingEvidence":"宅配 免運費","singleOrderTotal":1710,"priceDisplay":"1,710 元｜免運","promotion":{"type":"merchant_displayed_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:16+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/779084"},
+    {"id":"px-715944","productGroup":"px-715944","comparisonKey":"px-715944","category":"online_deals","department":"洗碗","name":"【妙管家】E護洗潔精補充包2000gx6包","brand":"妙管家","merchant":"全聯全電商","merchantSku":"715944","channel":"online","region":"台灣","store":null,"pack":null,"price":534,"currency":"TWD","merchantReferencePrice":774,"shipping":{"singleOrder":0,"freeFrom":null,"baseFeeBelowThreshold":null,"mode":"宅配","display":"免運"},"shippingEvidence":"宅配 免運費","singleOrderTotal":534,"priceDisplay":"534 元｜免運","promotion":{"type":"merchant_displayed_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:17+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/715944"},
+    {"id":"px-117943","productGroup":"px-117943","comparisonKey":"px-117943","category":"online_deals","department":"洗碗","name":"【白蘭】酵素去味洗碗精補充包-檸檬薄荷 800gx12包","brand":"白蘭","merchant":"全聯全電商","merchantSku":"117943","channel":"online","region":"台灣","store":null,"pack":null,"price":699,"currency":"TWD","merchantReferencePrice":1620,"shipping":{"singleOrder":0,"freeFrom":null,"baseFeeBelowThreshold":null,"mode":"宅配","display":"免運"},"shippingEvidence":"宅配 免運費","singleOrderTotal":699,"priceDisplay":"699 元｜免運","promotion":{"type":"merchant_displayed_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:17+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/117943"},
+    {"id":"px-117944","productGroup":"px-117944","comparisonKey":"px-117944","category":"online_deals","department":"洗碗","name":"【白蘭】酵素除菌洗碗精補充包-茶樹蘆薈 800gx12包","brand":"白蘭","merchant":"全聯全電商","merchantSku":"117944","channel":"online","region":"台灣","store":null,"pack":null,"price":699,"currency":"TWD","merchantReferencePrice":1620,"shipping":{"singleOrder":0,"freeFrom":null,"baseFeeBelowThreshold":null,"mode":"宅配","display":"免運"},"shippingEvidence":"宅配 免運費","singleOrderTotal":699,"priceDisplay":"699 元｜免運","promotion":{"type":"merchant_displayed_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:18+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/117944"},
+    {"id":"px-117952","productGroup":"px-117952","comparisonKey":"px-117952","category":"online_deals","department":"洗碗","name":"【依必朗】洗潔精補充包-柑橘 800gx12包","brand":"依必朗","merchant":"全聯全電商","merchantSku":"117952","channel":"online","region":"台灣","store":null,"pack":null,"price":534,"currency":"TWD","merchantReferencePrice":948,"shipping":{"singleOrder":0,"freeFrom":null,"baseFeeBelowThreshold":null,"mode":"宅配","display":"免運"},"shippingEvidence":"宅配 免運費","singleOrderTotal":534,"priceDisplay":"534 元｜免運","promotion":{"type":"merchant_displayed_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:19+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/117952"},
+    {"id":"px-117953","productGroup":"px-117953","comparisonKey":"px-117953","category":"online_deals","department":"洗碗","name":"【依必朗】依必朗洗潔精-柑橘 2800gx4瓶","brand":"依必朗","merchant":"全聯全電商","merchantSku":"117953","channel":"online","region":"台灣","store":null,"pack":null,"price":418,"currency":"TWD","merchantReferencePrice":508,"shipping":{"singleOrder":0,"freeFrom":null,"baseFeeBelowThreshold":null,"mode":"宅配","display":"免運"},"shippingEvidence":"宅配 免運費","singleOrderTotal":418,"priceDisplay":"418 元｜免運","promotion":{"type":"merchant_displayed_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:19+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/117953"},
+    {"id":"px-44665","productGroup":"px-44665","comparisonKey":"px-44665","category":"online_deals","department":"洗碗","name":"【魔術靈】超強力廚房清潔劑噴槍瓶-萊姆香 500mlx12瓶","brand":"魔術靈","merchant":"全聯全電商","merchantSku":"44665","channel":"online","region":"台灣","store":null,"pack":null,"price":828,"currency":"TWD","merchantReferencePrice":864,"shipping":{"singleOrder":0,"freeFrom":null,"baseFeeBelowThreshold":null,"mode":"宅配","display":"免運"},"shippingEvidence":"宅配 免運費","singleOrderTotal":828,"priceDisplay":"828 元｜免運","promotion":{"type":"merchant_displayed_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:19+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/44665"},
+    {"id":"px-44664","productGroup":"px-44664","comparisonKey":"px-44664","category":"online_deals","department":"洗碗","name":"【魔術靈】超強力廚房清潔劑經濟瓶-萊姆香 500mlx12瓶","brand":"魔術靈","merchant":"全聯全電商","merchantSku":"44664","channel":"online","region":"台灣","store":null,"pack":null,"price":588,"currency":"TWD","merchantReferencePrice":648,"shipping":{"singleOrder":0,"freeFrom":null,"baseFeeBelowThreshold":null,"mode":"宅配","display":"免運"},"shippingEvidence":"宅配 免運費","singleOrderTotal":588,"priceDisplay":"588 元｜免運","promotion":{"type":"merchant_displayed_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:18+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/44664"},
+    {"id":"px-3560","productGroup":"px-3560","comparisonKey":"px-3560","category":"online_deals","department":"洗碗","name":"【白熊】洗碗精 5kgx4桶","brand":"白熊","merchant":"全聯全電商","merchantSku":"3560","channel":"online","region":"台灣","store":null,"pack":null,"price":749,"currency":"TWD","merchantReferencePrice":800,"shipping":{"singleOrder":0,"freeFrom":null,"baseFeeBelowThreshold":null,"mode":"宅配","display":"免運"},"shippingEvidence":"宅配 免運費","singleOrderTotal":749,"priceDisplay":"749 元｜免運","promotion":{"type":"merchant_displayed_sale","start":null,"end":null,"conditions":[],"requiresCoupon":false},"availability":"in_stock_online","checked":"2026-12-03T21:43:21+08:00","evidence":"live_public_product_page","source":"https://pxbox.es.pxmart.com.tw/product/3560"}
   ],
   "campaigns": [
-    {
-      "id": "px-spring-100x8-bogo-20261120",
-      "category": "local_deals",
-      "name": "春風抽取式衛生紙 100抽×8包買一送一",
-      "merchant": "全聯",
-      "region": "高雄市及屏東市適用門市待門市核對",
-      "channel": "in_store",
-      "start": "2026-11-20",
-      "end": "2026-12-03",
-      "timezone": "Asia/Taipei",
-      "amount": 176,
-      "quantity": 2,
-      "conditions": [
-        "兩串共176元，每串88元",
-        "不保證個別門市庫存或資格，依官方檔期"
-      ],
-      "source": "https://www.pxmart.com.tw/campaign/life-will/classification/%E5%AE%B6%E7%94%A8%E7%B4%99%E5%93%81%E3%80%81%E8%A1%9B%E7%94%9F%E6%A3%89",
-      "evidence": "issuer_published"
-    },
-    {
-      "id": "pc-DAAG0W-A90091Z2L-buy2-off100-20260929",
-      "category": "online_deals",
-      "name": "春風山茶花 72包箱購：指定品任選2件現折100",
-      "merchant": "PChome 24h購物",
-      "channel": "online",
-      "region": "台灣",
-      "start": "2026-09-29",
-      "end": "2026-12-27",
-      "timezone": "Asia/Taipei",
-      "amount": null,
-      "discountAmount": 100,
-      "quantity": 2,
-      "conditions": [
-        "兩件符合活動資格才現折，不能寫成單箱減100",
-        "單箱頁面售價999元；不以平台券、點數或信用卡回饋計算"
-      ],
-      "source": "https://24h.pchome.com.tw/prod/DAAG0W-A90091Z2L",
-      "evidence": "live_public_product_page",
-      "checked": "2026-12-03T21:33:47+08:00"
-    },
-    {
-      "id": "mcd-bigarch-drinks-20261125",
-      "category": "food",
-      "name": "麥當勞霸牛堡分享盒加購指定飲品買一送一",
-      "merchant": "麥當勞",
-      "channel": "in_store",
-      "region": "台灣適用餐廳",
-      "start": "2026-11-25T10:30:00+08:00",
-      "end": "2026-12-15",
-      "timezone": "Asia/Taipei",
-      "amount": null,
-      "conditions": [
-        "須先購買霸牛堡分享盒，指定飲品同品項、尺寸及冷熱",
-        "最多買5送5，部分門市未供應，歡樂送不適用，售完即止"
-      ],
-      "source": "https://www.mcdonalds.com/tw/zh-tw/whats-hot/1125bigarch.html",
-      "evidence": "issuer_published"
-    },
-    {
-      "id": "ptpacific-muji-abcmart-20261114",
-      "category": "department_store",
-      "name": "MUJI × ABC-MART 會館特賣",
-      "merchant": "屏東太平洋百貨",
-      "channel": "in_store",
-      "region": "屏東市",
-      "store": "屏東市中正路72號",
-      "start": "2026-11-14",
-      "end": "2026-12-06",
-      "timezone": "Asia/Taipei",
-      "amount": null,
-      "conditions": [
-        "官方活動列表有檔期；未列單品售價，不做比價"
-      ],
-      "source": "https://ptpacific-mall.com/index.html",
-      "evidence": "issuer_indexed_page"
-    },
-    {
-      "id": "kcg-christmas-golden-week-20261219",
-      "category": "kaohsiung_government_events",
-      "name": "高雄聖誕生活節：聖誕黃金周",
-      "merchant": "高雄市政府經濟發展局",
-      "channel": "event",
-      "region": "高雄市",
-      "store": "中央公園及周邊商圈",
-      "start": "2026-12-19",
-      "end": "2026-12-27",
-      "timezone": "Asia/Taipei",
-      "amount": null,
-      "conditions": [
-        "此筆是12月19日到27日的黃金周，不等於整個生活節檔期",
-        "供活動獨立資料庫去重，不寫進比價"
-      ],
-      "source": "https://kcginfo.kcg.gov.tw/News_Content.aspx?n=C527413F7300192A&s=A296D9D40439F7FD",
-      "evidence": "issuer_published"
-    }
+    {"id":"px-spring-100x8-bogo-20261120","category":"local_deals","name":"春風抽取式衛生紙 100抽×8包買一送一","merchant":"全聯","region":"高雄市及屏東市適用門市待門市核對","channel":"in_store","start":"2026-11-20","end":"2026-12-03","timezone":"Asia/Taipei","amount":176,"quantity":2,"conditions":["兩串共176元，每串88元","不保證個別門市庫存或資格，依官方檔期"],"source":"https://www.pxmart.com.tw/campaign/life-will/classification/%E5%AE%B6%E7%94%A8%E7%B4%99%E5%93%81%E3%80%81%E8%A1%9B%E7%94%9F%E6%A3%89","evidence":"issuer_published"},
+    {"id":"pc-DAAG0W-A90091Z2L-buy2-off100-20260929","category":"online_deals","name":"春風山茶花 72包箱購：指定品任選2件現折100","merchant":"PChome 24h購物","channel":"online","region":"台灣","start":"2026-09-29","end":"2026-12-27","timezone":"Asia/Taipei","amount":null,"discountAmount":100,"quantity":2,"conditions":["兩件符合活動資格才現折，不能寫成單箱減100","單箱頁面售價999元；不以平台券、點數或信用卡回饋計算"],"source":"https://24h.pchome.com.tw/prod/DAAG0W-A90091Z2L","evidence":"live_public_product_page","checked":"2026-12-03T21:33:47+08:00"},
+    {"id":"mcd-bigarch-drinks-20261125","category":"food","name":"麥當勞霸牛堡分享盒加購指定飲品買一送一","merchant":"麥當勞","channel":"in_store","region":"台灣適用餐廳","start":"2026-11-25T10:30:00+08:00","end":"2026-12-15","timezone":"Asia/Taipei","amount":null,"conditions":["須先購買霸牛堡分享盒，指定飲品同品項、尺寸及冷熱","最多買5送5，部分門市未供應，歡樂送不適用，售完即止"],"source":"https://www.mcdonalds.com/tw/zh-tw/whats-hot/1125bigarch.html","evidence":"issuer_published"},
+    {"id":"ptpacific-muji-abcmart-20261114","category":"department_store","name":"MUJI × ABC-MART 會館特賣","merchant":"屏東太平洋百貨","channel":"in_store","region":"屏東市","store":"屏東市中正路72號","start":"2026-11-14","end":"2026-12-06","timezone":"Asia/Taipei","amount":null,"conditions":["官方活動列表有檔期；未列單品售價，不做比價"],"source":"https://ptpacific-mall.com/index.html","evidence":"issuer_indexed_page"},
+    {"id":"kcg-christmas-golden-week-20261219","category":"kaohsiung_government_events","name":"高雄聖誕生活節：聖誕黃金周","merchant":"高雄市政府經濟發展局","channel":"event","region":"高雄市","store":"中央公園及周邊商圈","start":"2026-12-19","end":"2026-12-27","timezone":"Asia/Taipei","amount":null,"conditions":["此筆是12月19日到27日的黃金周，不等於整個生活節檔期","供活動獨立資料庫去重，不寫進比價"],"source":"https://kcginfo.kcg.gov.tw/News_Content.aspx?n=C527413F7300192A&s=A296D9D40439F7FD","evidence":"issuer_published"},
+    {"id":"mega-vol033-consofy-120-24","category":"local_deals","name":"CONSOFY 三層抽取式衛生紙 120抽×24包","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":345,"currency":"TWD","quantity":1,"pricePerRetailUnit":345.0,"singleItemAdvertisedPrice":null,"conditions":["大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=16","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-deyi-3-100-24","category":"local_deals","name":"得意三層抽取式衛生紙 100抽×24包","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":329,"currency":"TWD","quantity":1,"pricePerRetailUnit":329.0,"singleItemAdvertisedPrice":null,"conditions":["大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=16","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00","comparisonKey":"deyi-3-100-24"},
+    {"id":"mega-vol033-kleenex-4-80-20","category":"local_deals","name":"舒潔極絨厚四層抽取衛生紙 80抽×20包","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":379,"currency":"TWD","quantity":1,"pricePerRetailUnit":379.0,"singleItemAdvertisedPrice":null,"conditions":["大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=16","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-paseo-3-100-24","category":"local_deals","name":"PASEO 三層柔韌舒適抽取式衛生紙 100抽×24包","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":349,"currency":"TWD","quantity":1,"pricePerRetailUnit":349.0,"singleItemAdvertisedPrice":null,"conditions":["大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=16","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-pro-3-100-24","category":"local_deals","name":"倍潔雅好韌真 Pro 三層抽取式衛生紙 100抽×24包","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":630,"currency":"TWD","quantity":2,"pricePerRetailUnit":315.0,"singleItemAdvertisedPrice":329,"conditions":["2件合計630元，平均每件315.00元","大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=16","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-vinda-3-110-24","category":"local_deals","name":"維達韌式滑感三層抽取式衛生紙 110抽×24包","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":325,"currency":"TWD","quantity":1,"pricePerRetailUnit":325.0,"singleItemAdvertisedPrice":null,"conditions":["大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=16","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00","comparisonKey":"vinda-3-110-24"},
+    {"id":"mega-vol033-vinda-k-140-6","category":"local_deals","name":"維達全能萬用廚房紙巾 140組×6捲","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":158,"currency":"TWD","quantity":2,"pricePerRetailUnit":79.0,"singleItemAdvertisedPrice":158,"conditions":["買一送一；2件合計158元，平均每件79.00元","大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=16","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-tender-100-3","category":"local_deals","name":"情人抽取式萬用紙巾 100抽×3包","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":59,"currency":"TWD","quantity":1,"pricePerRetailUnit":59.0,"singleItemAdvertisedPrice":null,"conditions":["大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=16","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-tenderfine-100-24","category":"local_deals","name":"唯潔雅清淨柔感抽取式衛生紙 100抽×24包","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":429,"currency":"TWD","quantity":2,"pricePerRetailUnit":214.5,"singleItemAdvertisedPrice":219,"conditions":["2件合計429元，平均每件214.50元","大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=16","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-deyi-130-10","category":"local_deals","name":"得意抽取式衛生紙 130抽×10包","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":127,"currency":"TWD","quantity":1,"pricePerRetailUnit":127.0,"singleItemAdvertisedPrice":null,"conditions":["大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=16","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-spring-110-24","category":"local_deals","name":"春風抽取式衛生紙 110抽×24包","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":279,"currency":"TWD","quantity":1,"pricePerRetailUnit":279.0,"singleItemAdvertisedPrice":null,"conditions":["大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=16","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-snow-300-6","category":"local_deals","name":"雪柔平版式花紋衛生紙 300抽×6包","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":99,"currency":"TWD","quantity":1,"pricePerRetailUnit":99.0,"singleItemAdvertisedPrice":null,"conditions":["大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=16","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-tian-new-15","category":"local_deals","name":"天生好米富里新米台梗九號米 1.5公斤","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":258,"currency":"TWD","quantity":2,"pricePerRetailUnit":129.0,"singleItemAdvertisedPrice":258,"conditions":["買一送一；2件合計258元，平均每件129.00元","大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=20","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-tian-taro-25","category":"local_deals","name":"天生好米富里芋香米 2.5公斤","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":438,"currency":"TWD","quantity":2,"pricePerRetailUnit":219.0,"singleItemAdvertisedPrice":226,"conditions":["2件合計438元，平均每件219.00元","大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=20","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-tian-30","category":"local_deals","name":"天生好米富里一等米 3公斤","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":239,"currency":"TWD","quantity":1,"pricePerRetailUnit":239.0,"singleItemAdvertisedPrice":null,"conditions":["大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=20","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-three-12","category":"local_deals","name":"三好米晶鮮長米 12公斤","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":549,"currency":"TWD","quantity":1,"pricePerRetailUnit":549.0,"singleItemAdvertisedPrice":null,"conditions":["大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=20","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-three-tainan11-6","category":"local_deals","name":"三好米契作台南十一號米 6公斤","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":359,"currency":"TWD","quantity":1,"pricePerRetailUnit":359.0,"singleItemAdvertisedPrice":null,"conditions":["大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=20","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-gold-spring-15","category":"local_deals","name":"金農米宛如鮮の米 1.5公斤","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":218,"currency":"TWD","quantity":2,"pricePerRetailUnit":109.0,"singleItemAdvertisedPrice":218,"conditions":["買一送一；2件合計218元，平均每件109.00元","大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=20","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-gold-smallfarmer-2","category":"local_deals","name":"金農米履歷小農種米 2公斤","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":145,"currency":"TWD","quantity":1,"pricePerRetailUnit":145.0,"singleItemAdvertisedPrice":null,"conditions":["大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=20","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-rice-penglai-10","category":"local_deals","name":"蓬萊米（二等米）10公斤","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":599,"currency":"TWD","quantity":1,"pricePerRetailUnit":599.0,"singleItemAdvertisedPrice":null,"conditions":["大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=20","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-happy-sun-oil2","category":"local_deals","name":"得意的一天葵花油 2公升","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":218,"currency":"TWD","quantity":1,"pricePerRetailUnit":218.0,"singleItemAdvertisedPrice":null,"conditions":["大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=20","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-happy-rice-oil24","category":"local_deals","name":"得意的一天日本玄米油 2.4公升","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":395,"currency":"TWD","quantity":1,"pricePerRetailUnit":395.0,"singleItemAdvertisedPrice":null,"conditions":["大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=20","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-fusoil1","category":"local_deals","name":"福壽玄米油 1公升","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":189,"currency":"TWD","quantity":1,"pricePerRetailUnit":189.0,"singleItemAdvertisedPrice":null,"conditions":["大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=20","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-rio-sunflower1","category":"local_deals","name":"Rio Santo 純葵花油 1公升","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":159,"currency":"TWD","quantity":2,"pricePerRetailUnit":79.5,"singleItemAdvertisedPrice":99,"conditions":["2件合計159元，平均每件79.50元","大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=20","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-pocari-580x4","category":"local_deals","name":"寶礦力水得運動飲料 580毫升×4入","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":79,"currency":"TWD","quantity":1,"pricePerRetailUnit":79.0,"singleItemAdvertisedPrice":null,"conditions":["大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=20","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-pocari-240","category":"local_deals","name":"寶礦力水得運動飲料 240毫升","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":29,"currency":"TWD","quantity":3,"pricePerRetailUnit":9.67,"singleItemAdvertisedPrice":12,"conditions":["3件合計29元，平均每件9.67元","大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=20","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-yue-6000","category":"local_deals","name":"悅氏 Light 鹼性水 6公升","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":88,"currency":"TWD","quantity":2,"pricePerRetailUnit":44.0,"singleItemAdvertisedPrice":45,"conditions":["2件合計88元，平均每件44.00元","大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=20","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-orange-dish-500","category":"local_deals","name":"橘子工坊去油淨味碗盤洗滌液補充包 500毫升","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":129,"currency":"TWD","quantity":1,"pricePerRetailUnit":129.0,"singleItemAdvertisedPrice":null,"conditions":["大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=26","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00","comparisonKey":"orange-house-degrease-dish-refill-500ml"},
+    {"id":"mega-vol033-op-clean-800","category":"local_deals","name":"OP 茶酚淨洗潔精補充包清雅茶香 800公克","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":218,"currency":"TWD","quantity":2,"pricePerRetailUnit":109.0,"singleItemAdvertisedPrice":218,"conditions":["買一送一；2件合計218元，平均每件109.00元","大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=26","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-white-kitchen-600","category":"local_deals","name":"白博士廚房清潔劑 600毫升","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":129,"currency":"TWD","quantity":2,"pricePerRetailUnit":64.5,"singleItemAdvertisedPrice":67,"conditions":["2件合計129元，平均每件64.50元","大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=26","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-clean-power-3800","category":"local_deals","name":"潔霜 S 浴廁清潔劑桶裝潔淨杏香 3800公克","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":149,"currency":"TWD","quantity":1,"pricePerRetailUnit":149.0,"singleItemAdvertisedPrice":null,"conditions":["大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=26","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-clean-power-1050","category":"local_deals","name":"潔霜 S 浴廁清潔劑清新薄荷 1050公克","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":99,"currency":"TWD","quantity":2,"pricePerRetailUnit":49.5,"singleItemAdvertisedPrice":55,"conditions":["2件合計99元，平均每件49.50元","大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=26","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-mr-muscle-750","category":"local_deals","name":"威猛先生強效潔廁劑果漾清新 750毫升","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":95,"currency":"TWD","quantity":2,"pricePerRetailUnit":47.5,"singleItemAdvertisedPrice":57,"conditions":["2件合計95元，平均每件47.50元","大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=26","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-mao-laundry-6x300","category":"local_deals","name":"毛寶洗衣槽專用去污劑 300公克×6入","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":198,"currency":"TWD","quantity":2,"pricePerRetailUnit":99.0,"singleItemAdvertisedPrice":109,"conditions":["2件合計198元，平均每件99.00元","大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=26","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"mega-vol033-skb-cotton-80x2","category":"local_deals","name":"絲花化妝棉 80片×2入","merchant":"大全聯","channel":"in_store","region":"高雄市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-17","timezone":"Asia/Taipei","amount":69,"currency":"TWD","quantity":1,"pricePerRetailUnit":69.0,"singleItemAdvertisedPrice":null,"conditions":["大全聯實體門市限定；門市庫存未逐店確認，售完為止"],"source":"https://www.pxmart.com.tw/mega/uploads/2026_Vol_033_9a3d2d2acf.pdf#page=26","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"cosmed-20261204-panten-12x8","category":"local_deals","name":"潘婷 PRO-V 高濃保濕髮膜 12毫升×8","merchant":"康是美","channel":"in_store","region":"高雄市、屏東市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-06","timezone":"Asia/Taipei","amount":209,"currency":"TWD","quantity":1,"pricePerRetailUnit":209.0,"merchantReferencePricePerUnit":395,"conditions":["指定強韌防斷、水潤修護、密集修護款","實體店限定；門市庫存未逐店確認，售完為止"],"source":"https://www.cosmed.com.tw/news_detail.aspx?id=3180","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"cosmed-20261204-silcot-40","category":"local_deals","name":"絲花美顏洗臉巾柔潤款 40片","merchant":"康是美","channel":"in_store","region":"高雄市、屏東市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-06","timezone":"Asia/Taipei","amount":339,"currency":"TWD","quantity":4,"pricePerRetailUnit":84.75,"merchantReferencePricePerUnit":178,"conditions":["一般款或珍珠紋款；4件合計","實體店限定；門市庫存未逐店確認，售完為止"],"source":"https://www.cosmed.com.tw/news_detail.aspx?id=3180","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"cosmed-20261204-ariel-800","category":"local_deals","name":"ARIEL 抗菌洗衣精／洗衣液 800公克","merchant":"康是美","channel":"in_store","region":"高雄市、屏東市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-06","timezone":"Asia/Taipei","amount":99,"currency":"TWD","quantity":1,"pricePerRetailUnit":99.0,"merchantReferencePricePerUnit":229,"conditions":["抗菌去漬、室內晾衣指定款","實體店限定；門市庫存未逐店確認，售完為止"],"source":"https://www.cosmed.com.tw/news_detail.aspx?id=3180","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"cosmed-20261204-sofy-2","category":"local_deals","name":"蘇菲超熟睡褲內褲型衛生棉 2片","merchant":"康是美","channel":"in_store","region":"高雄市、屏東市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-06","timezone":"Asia/Taipei","amount":178,"currency":"TWD","quantity":4,"pricePerRetailUnit":44.5,"merchantReferencePricePerUnit":99,"conditions":["M、L、XL 指定尺寸；4件合計","實體店限定；門市庫存未逐店確認，售完為止"],"source":"https://www.cosmed.com.tw/news_detail.aspx?id=3180","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"cosmed-20261204-green-wash-400","category":"local_deals","name":"綠的植物抗菌潔手慕斯 400毫升","merchant":"康是美","channel":"in_store","region":"高雄市、屏東市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-06","timezone":"Asia/Taipei","amount":79,"currency":"TWD","quantity":1,"pricePerRetailUnit":79.0,"merchantReferencePricePerUnit":159,"conditions":["繽紛水果、水族樂園指定款","實體店限定；門市庫存未逐店確認，售完為止"],"source":"https://www.cosmed.com.tw/news_detail.aspx?id=3180","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"cosmed-20261204-cow-90","category":"local_deals","name":"日本牛乳石鹼牛乳香皂 90公克","merchant":"康是美","channel":"in_store","region":"高雄市、屏東市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-06","timezone":"Asia/Taipei","amount":29,"currency":"TWD","quantity":1,"pricePerRetailUnit":29.0,"merchantReferencePricePerUnit":45,"conditions":["依 DM 指定款","實體店限定；門市庫存未逐店確認，售完為止"],"source":"https://www.cosmed.com.tw/news_detail.aspx?id=3180","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"},
+    {"id":"cosmed-20261204-megami-3","category":"local_deals","name":"MEGAMI Ex 醜白兔乾濕兩用洗顏巾 3入組","merchant":"康是美","channel":"in_store","region":"高雄市、屏東市適用門市","store":null,"availability":"branch_stock_unverified","start":"2026-12-04","end":"2026-12-06","timezone":"Asia/Taipei","amount":265,"currency":"TWD","quantity":1,"pricePerRetailUnit":265.0,"merchantReferencePricePerUnit":399,"conditions":["聯名款","實體店限定；門市庫存未逐店確認，售完為止"],"source":"https://www.cosmed.com.tw/news_detail.aspx?id=3180","evidence":"official_dm_visual","checked":"2026-12-03T21:44:37+08:00"}
   ],
   "recheck": [
-    {
-      "merchant": "momo購物網",
-      "name": "春風柔韌細緻抽取式衛生紙",
-      "channel": "online",
-      "category": "online_deals",
-      "comparisonKey": "spring-fine-110x72",
-      "source": "https://www.momoshop.com.tw/product/11341670",
-      "reason": "搜尋索引有同規格與1050元，但直接讀取商品頁受限，快照仍顯示舊出貨日。先不當現價或參與排名。"
-    },
-    {
-      "merchant": "Bic Camera／Kojima",
-      "name": "日本旅客免稅折扣券",
-      "category": "overseas",
-      "source": "https://www.taxfreeshops.jp/zhtw/shop/900000172/coupon/399",
-      "checkAgainst": "https://www.biccamera.com/bc/c/super/okaimono/oshiharai/taxfree/index.jsp",
-      "reason": "合作頁券面效期至 2026-12-31，但免稅規則已更新；折扣適用方式須交叉確認，既有海外資料仍由原檔遷移檢查。"
-    },
-    {
-      "merchant": "PChome 24h購物",
-      "name": "橘子工坊去油淨味碗盤洗滌液補充包",
-      "comparisonKey": "orange-house-degrease-dish-refill-500ml",
-      "category": "online_deals",
-      "source": "https://24h.pchome.com.tw/prod/DAAZ5X-A900FEKP4",
-      "reason": "原始頁未確認可用現價，不入比價排名。"
-    }
+    {"merchant":"momo購物網","name":"春風柔韌細緻抽取式衛生紙","channel":"online","category":"online_deals","comparisonKey":"spring-fine-110x72","source":"https://www.momoshop.com.tw/product/11341670","reason":"搜尋索引有同規格與1050元，但直接讀取商品頁受限，快照仍顯示舊出貨日。先不當現價或參與排名。"},
+    {"merchant":"Bic Camera／Kojima","name":"日本旅客免稅折扣券","category":"overseas","source":"https://www.taxfreeshops.jp/zhtw/shop/900000172/coupon/399","checkAgainst":"https://www.biccamera.com/bc/c/super/okaimono/oshiharai/taxfree/index.jsp","reason":"合作頁券面效期至 2026-12-31，但免稅規則已更新；折扣適用方式須交叉確認，既有海外資料仍由原檔遷移檢查。"},
+    {"merchant":"PChome 24h購物","name":"橘子工坊去油淨味碗盤洗滌液補充包","comparisonKey":"orange-house-degrease-dish-refill-500ml","category":"online_deals","source":"https://24h.pchome.com.tw/prod/DAAZ5X-A900FEKP4","reason":"原始頁未確認可用現價，不入比價排名。"}
   ],
-  "coverage": {
-    "online": "直接驗證全聯全電商、PChome 兩家，momo 等候複查",
-    "local": "全聯公開 DM，尚未逐門市複核",
-    "department_store": "屏東市一項官方活動索引，無商品價格",
-    "food": "麥當勞官網一項",
-    "overseas": "候選待驗，不增加正式資料",
-    "kaohsiung_government_events": "供獨立活動資料庫一項去重驗收"
-  }
+  "coverage": {"online":"本輪擴大查全聯全電商、PChome 的紙品、洗衣、洗碗原始商品頁；屈臣氏被阻擋","local":"已入大全聯與康是美官方檔期選品，門市庫存未逐店核實","department_store":"屏東市一項官方活動索引，無商品價格","food":"麥當勞官網一項","overseas":"候選待驗，不增加正式資料","kaohsiung_government_events":"供獨立活動資料庫一項去重驗收"},
+  "lastScan": {"checked":"2026-12-03T21:44:37+08:00","sourceStats":[{"site":"pc","url":"https://24h.pchome.com.tw/store/DAAG4S","http":200,"discovered":42},{"site":"pc","url":"https://24h.pchome.com.tw/store/DAAK0O","http":200,"discovered":44},{"site":"pc","url":"https://24h.pchome.com.tw/store/DAAZ43","http":200,"discovered":57},{"site":"px","url":"https://pxbox.es.pxmart.com.tw/category/810/811/813","http":200,"discovered":20},{"site":"px","url":"https://pxbox.es.pxmart.com.tw/category/851/852/853","http":200,"discovered":20},{"site":"px","url":"https://pxbox.es.pxmart.com.tw/category/1212/1218/1219","http":200,"discovered":20},{"site":"ws","url":"https://www.watsons.com.tw/promo-1212-campaign","http":403,"discovered":0}],"productPagesAttempted":51,"onlineVerifiedNew":31,"dmVerifiedNew":42,"dmDetails":[{"merchant":"大全聯","coverage":"官方Vol.033 共32頁，逐筆校對第16、20、26頁的選品；非全本採錄"},{"merchant":"康是美","coverage":"12/4–12/6 門市促銷官方圖，逐筆核對日用品"},{"merchant":"全聯","coverage":"官網 12/3 結束，未把舊檔當新檔"},{"merchant":"屈臣氏","coverage":"型錄官方入口已找到，商品直讀403，本輪不當已完成"},{"merchant":"寶雅","coverage":"瀏覽官方入口，尚未逐品核實"},{"merchant":"美廉社","coverage":"型錄直讀403，尚未逐品核實"},{"merchant":"家樂福／萬家福","coverage":"找到型錄線索，尚未找到原始細項可獨立核實"}],"limitations":["PChome 部分商品頁 429，已停止重試並保留結果；精確運費依配送方式及實際訂單","門市 DM 不是各分店庫存","各通路持續補，不宣稱全網或各分店已查完"]}
 }
