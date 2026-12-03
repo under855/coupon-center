@@ -1,17 +1,29 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "events": [
     {
       "id": "kh2026-christmas",
       "name": "高雄聖誕生活節",
       "start": "2026-11-13",
-      "end": "2026-12-27",
-      "hours": "",
-      "district": "新興區",
+      "end": "2027-01-03",
+      "hours": "燈飾每日 17:30–24:00；市集依場次",
+      "district": "前金區",
       "venue": "中央公園",
       "fee": "依公告",
       "type": "節慶",
       "source": "https://khh.travel/zh-tw/event/calendardetail/8235/"
+    },
+    {
+      "id": "kh2026-eslite",
+      "name": "誠品禮物市集・貓步漫遊",
+      "start": "2026-12-03",
+      "end": "2026-12-27",
+      "hours": "",
+      "district": "鼓山區",
+      "venue": "誠品生活義享店",
+      "fee": "依公告",
+      "type": "文創市集",
+      "source": "https://www.accupass.com/search?q=%E5%B8%82%E9%9B%86%E8%A1%A8%E6%BC%94"
     },
     {
       "id": "kh2026-open",
@@ -26,30 +38,6 @@
       "source": "https://khh.travel/zh-tw/event/calendardetail/8041/"
     },
     {
-      "id": "kh2026-tree",
-      "name": "小樹市集in高雄",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "hours": "",
-      "district": "",
-      "venue": "地點依公告",
-      "fee": "依公告",
-      "type": "親子二手市集",
-      "source": "https://kcginfo.kcg.gov.tw/pda/active_content.aspx?s=9CF4A763AF003B88"
-    },
-    {
-      "id": "kh2026-sake",
-      "name": "下酒祭 FEAT.日本",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "hours": "15:00–22:00",
-      "district": "鹽埕區",
-      "venue": "高雄流行音樂中心",
-      "fee": "依公告",
-      "type": "美食音樂市集",
-      "source": "https://khh.travel/zh-tw/event/calendardetail/8169/"
-    },
-    {
       "id": "kh2026-aaa",
       "name": "Asia Artist Awards",
       "start": "2026-12-05",
@@ -60,6 +48,18 @@
       "fee": "售票",
       "type": "演出",
       "source": "https://khh.travel/zh-tw/event/calendardetail/7689/"
+    },
+    {
+      "id": "kh2026-ffk",
+      "name": "駁二動漫祭 FFK19",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "hours": "10:30–17:00",
+      "district": "鹽埕區",
+      "venue": "駁二藝術特區",
+      "fee": "兩日票200元",
+      "type": "動漫展",
+      "source": "https://www.f-2.com.tw/activitys/2026-%E9%A7%81%E4%BA%8C%E5%8B%95%E6%BC%AB%E7%A5%AD%EF%BC%8D%E5%90%8C%E4%BA%BA%E8%AA%8C%E5%89%B5%E4%BD%9C%E5%B1%95/"
     },
     {
       "id": "kh2026-kahuzas",
@@ -74,16 +74,28 @@
       "source": "https://khh.travel/zh-tw/event/calendardetail/8248/"
     },
     {
-      "id": "kh2026-ffk",
-      "name": "駁二動漫祭 FFK19",
+      "id": "kh2026-sake",
+      "name": "下酒祭 FEAT.日本",
       "start": "2026-12-05",
       "end": "2026-12-06",
-      "hours": "10:30–17:00",
+      "hours": "15:00–22:00",
       "district": "鹽埕區",
-      "venue": "駁二藝術特區",
-      "fee": "兩日票200元",
-      "type": "動漫展",
-      "source": "https://www.f-2.com.tw/activitys/2026-%E9%A7%81%E4%BA%8C%E5%8B%95%E6%BC%AB%E7%A5%AD%EF%BC%8D%E5%90%8C%E4%BA%BA%E8%AA%8C%E5%89%B5%E4%BD%9C%E5%B1%95/"
+      "venue": "高雄流行音樂中心",
+      "fee": "依公告",
+      "type": "美食音樂市集",
+      "source": "https://khh.travel/zh-tw/event/calendardetail/8169/"
+    },
+    {
+      "id": "kh2026-tree",
+      "name": "小樹市集in高雄",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "hours": "12/5、12/6 每日 12:00–17:00",
+      "district": "",
+      "venue": "愛河河西路",
+      "fee": "依公告",
+      "type": "親子二手市集",
+      "source": "https://kcginfo.kcg.gov.tw/pda/active_content.aspx?s=9CF4A763AF003B88"
     },
     {
       "id": "kh2026-stu",
@@ -146,16 +158,16 @@
       "source": "https://khh.travel/zh-tw/event/calendardetail/8188/"
     },
     {
-      "id": "kh2026-eslite",
-      "name": "誠品禮物市集・貓步漫遊",
-      "start": "2026-12-03",
+      "id": "kh2026-mofan-enjoy-christmas",
+      "name": "舊愛過聖誕・好物再相遇",
+      "start": "2026-12-25",
       "end": "2026-12-27",
       "hours": "",
-      "district": "鼓山區",
-      "venue": "誠品生活義享店",
-      "fee": "依公告",
-      "type": "文創市集",
-      "source": "https://www.accupass.com/search?q=%E5%B8%82%E9%9B%86%E8%A1%A8%E6%BC%94"
+      "district": "新興區",
+      "venue": "墨凡美麗島商場（捷運美麗島站 B1）",
+      "fee": "市集免費入場",
+      "type": "二手市集",
+      "source": "https://www.mofan.co.com/news-detail/mofan-formosa-christmas-2026/"
     }
   ]
 }
