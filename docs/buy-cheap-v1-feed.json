@@ -1,0 +1,391 @@
+{
+  "schemaVersion": "buy-cheap-v1-seed.1",
+  "isStaging": true,
+  "capturedOn": "2026-12-03",
+  "productPrices": [
+    {
+      "id": "px-25973",
+      "productGroup": "spring-camellia",
+      "comparisonKey": "spring-camellia-110x12",
+      "name": "春風山茶花柔韌感抽取式衛生紙",
+      "brand": "春風",
+      "merchant": "全聯全電商",
+      "merchantSku": "25973",
+      "channel": "online",
+      "region": "台灣",
+      "store": null,
+      "pack": {
+        "sheetsPerPack": 110,
+        "packs": 12
+      },
+      "price": 147,
+      "currency": "TWD",
+      "merchantReferencePrice": 195,
+      "pricePer100Sheets": 11.14,
+      "shipping": {
+        "singleOrder": 80,
+        "freeFrom": 399
+      },
+      "singleOrderTotal": 227,
+      "promotion": {
+        "type": "direct_sale",
+        "start": null,
+        "end": null,
+        "conditions": [],
+        "requiresCoupon": false
+      },
+      "availability": "in_stock_online",
+      "checked": "2026-12-03T21:33:47+08:00",
+      "evidence": "live_public_product_page",
+      "source": "https://pxbox.es.pxmart.com.tw/product/25973"
+    },
+    {
+      "id": "pc-DAAG4S-A90091Z33",
+      "productGroup": "spring-camellia",
+      "comparisonKey": "spring-camellia-110x12",
+      "name": "春風山茶花柔韌感抽取式衛生紙",
+      "brand": "春風",
+      "merchant": "PChome 24h購物",
+      "merchantSku": "DAAG4S-A90091Z33",
+      "channel": "online",
+      "region": "台灣",
+      "store": null,
+      "pack": {
+        "sheetsPerPack": 110,
+        "packs": 12
+      },
+      "price": 165,
+      "currency": "TWD",
+      "merchantReferencePrice": 239,
+      "pricePer100Sheets": 12.5,
+      "shipping": {
+        "singleOrder": null,
+        "freeFrom": 490
+      },
+      "singleOrderTotal": null,
+      "promotion": {
+        "type": "direct_sale",
+        "start": null,
+        "end": null,
+        "conditions": [],
+        "requiresCoupon": false
+      },
+      "availability": "in_stock_online",
+      "checked": "2026-12-03T21:33:47+08:00",
+      "evidence": "live_public_product_page",
+      "source": "https://24h.pchome.com.tw/prod/DAAG4S-A90091Z33"
+    },
+    {
+      "id": "pc-DAAG8M-A900F1TE8",
+      "productGroup": "spring-camellia",
+      "comparisonKey": "spring-camellia-110x24",
+      "name": "春風山茶花柔韌感抽取式衛生紙",
+      "brand": "春風",
+      "merchant": "PChome 24h購物",
+      "merchantSku": "DAAG8M-A900F1TE8",
+      "channel": "online",
+      "region": "台灣",
+      "store": null,
+      "pack": {
+        "sheetsPerPack": 110,
+        "packs": 24
+      },
+      "price": 419,
+      "currency": "TWD",
+      "merchantReferencePrice": 599,
+      "pricePer100Sheets": 15.87,
+      "shipping": {
+        "singleOrder": null,
+        "freeFrom": null
+      },
+      "singleOrderTotal": null,
+      "promotion": {
+        "type": "direct_sale",
+        "start": null,
+        "end": null,
+        "conditions": [],
+        "requiresCoupon": false
+      },
+      "availability": "in_stock_online",
+      "checked": "2026-12-03T21:33:47+08:00",
+      "evidence": "live_public_product_page",
+      "source": "https://24h.pchome.com.tw/prod/DAAG8M-A900F1TE8"
+    },
+    {
+      "id": "pc-DAAG0W-A90091Z2L",
+      "productGroup": "spring-camellia",
+      "comparisonKey": "spring-camellia-110x72",
+      "name": "春風山茶花柔韌感抽取式衛生紙",
+      "brand": "春風",
+      "merchant": "PChome 24h購物",
+      "merchantSku": "DAAG0W-A90091Z2L",
+      "channel": "online",
+      "region": "台灣",
+      "store": null,
+      "pack": {
+        "sheetsPerPack": 110,
+        "packs": 72
+      },
+      "price": 999,
+      "currency": "TWD",
+      "merchantReferencePrice": 1299,
+      "pricePer100Sheets": 12.61,
+      "shipping": {
+        "singleOrder": 0,
+        "freeFrom": 490
+      },
+      "singleOrderTotal": 999,
+      "promotion": {
+        "type": "direct_sale",
+        "start": null,
+        "end": null,
+        "conditions": [],
+        "requiresCoupon": false
+      },
+      "availability": "in_stock_online",
+      "checked": "2026-12-03T21:33:47+08:00",
+      "evidence": "live_public_product_page",
+      "source": "https://24h.pchome.com.tw/prod/DAAG0W-A90091Z2L"
+    },
+    {
+      "id": "px-25890",
+      "productGroup": "spring-fine",
+      "comparisonKey": "spring-fine-110x10",
+      "name": "春風柔韌細緻抽取式衛生紙",
+      "brand": "春風",
+      "merchant": "全聯全電商",
+      "merchantSku": "25890",
+      "channel": "online",
+      "region": "台灣",
+      "store": null,
+      "pack": {
+        "sheetsPerPack": 110,
+        "packs": 10
+      },
+      "price": 149,
+      "currency": "TWD",
+      "merchantReferencePrice": 169,
+      "pricePer100Sheets": 13.55,
+      "shipping": {
+        "singleOrder": 80,
+        "freeFrom": 399
+      },
+      "singleOrderTotal": 229,
+      "promotion": {
+        "type": "direct_sale",
+        "start": null,
+        "end": null,
+        "conditions": [],
+        "requiresCoupon": false
+      },
+      "availability": "in_stock_online",
+      "checked": "2026-12-03T21:33:47+08:00",
+      "evidence": "live_public_product_page",
+      "source": "https://pxbox.es.pxmart.com.tw/product/25890"
+    },
+    {
+      "id": "pc-DAAG4E-A900H8615",
+      "productGroup": "spring-fine",
+      "comparisonKey": "spring-fine-110x72",
+      "name": "春風柔韌細緻抽取式衛生紙",
+      "brand": "春風",
+      "merchant": "PChome 24h購物",
+      "merchantSku": "DAAG4E-A900H8615",
+      "channel": "online",
+      "region": "台灣",
+      "store": null,
+      "pack": {
+        "sheetsPerPack": 110,
+        "packs": 72
+      },
+      "price": 1050,
+      "currency": "TWD",
+      "merchantReferencePrice": null,
+      "pricePer100Sheets": 13.26,
+      "shipping": {
+        "singleOrder": null,
+        "freeFrom": null
+      },
+      "singleOrderTotal": null,
+      "promotion": {
+        "type": "price_only",
+        "start": null,
+        "end": null,
+        "conditions": [],
+        "requiresCoupon": false
+      },
+      "availability": "in_stock_online",
+      "checked": "2026-12-03T21:33:47+08:00",
+      "evidence": "live_public_product_page",
+      "source": "https://24h.pchome.com.tw/prod/DAAG4E-A900H8615"
+    },
+    {
+      "id": "px-10314",
+      "productGroup": "orange-house-degrease-dish-refill",
+      "comparisonKey": "orange-house-degrease-dish-refill-500ml",
+      "name": "橘子工坊去油淨味碗盤洗滌液補充包",
+      "brand": "橘子工坊",
+      "merchant": "全聯全電商",
+      "merchantSku": "10314",
+      "channel": "online",
+      "region": "台灣",
+      "store": null,
+      "pack": {
+        "milliliters": 500,
+        "packs": 1
+      },
+      "price": 139,
+      "currency": "TWD",
+      "merchantReferencePrice": 165,
+      "pricePer100Milliliters": 27.8,
+      "shipping": {
+        "singleOrder": 80,
+        "freeFrom": 399
+      },
+      "singleOrderTotal": 219,
+      "promotion": {
+        "type": "direct_sale",
+        "start": null,
+        "end": null,
+        "conditions": [],
+        "requiresCoupon": false
+      },
+      "availability": "in_stock_online",
+      "checked": "2026-12-03T21:34:56+08:00",
+      "evidence": "live_public_product_page",
+      "source": "https://pxbox.es.pxmart.com.tw/product/10314"
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "px-spring-100x8-bogo-20261120",
+      "category": "local_deals",
+      "name": "春風抽取式衛生紙 100抽×8包買一送一",
+      "merchant": "全聯",
+      "region": "高雄市及屏東市適用門市待門市核對",
+      "channel": "in_store",
+      "start": "2026-11-20",
+      "end": "2026-12-03",
+      "timezone": "Asia/Taipei",
+      "amount": 176,
+      "quantity": 2,
+      "conditions": [
+        "兩串共176元，每串88元",
+        "不保證個別門市庫存或資格，依官方檔期"
+      ],
+      "source": "https://www.pxmart.com.tw/campaign/life-will/classification/%E5%AE%B6%E7%94%A8%E7%B4%99%E5%93%81%E3%80%81%E8%A1%9B%E7%94%9F%E6%A3%89",
+      "evidence": "issuer_published"
+    },
+    {
+      "id": "pc-DAAG0W-A90091Z2L-buy2-off100-20260929",
+      "category": "online_deals",
+      "name": "春風山茶花 72包箱購：指定品任選2件現折100",
+      "merchant": "PChome 24h購物",
+      "channel": "online",
+      "region": "台灣",
+      "start": "2026-09-29",
+      "end": "2026-12-27",
+      "timezone": "Asia/Taipei",
+      "amount": null,
+      "discountAmount": 100,
+      "quantity": 2,
+      "conditions": [
+        "兩件符合活動資格才現折，不能寫成單箱減100",
+        "單箱頁面售價999元；不以平台券、點數或信用卡回饋計算"
+      ],
+      "source": "https://24h.pchome.com.tw/prod/DAAG0W-A90091Z2L",
+      "evidence": "live_public_product_page",
+      "checked": "2026-12-03T21:33:47+08:00"
+    },
+    {
+      "id": "mcd-bigarch-drinks-20261125",
+      "category": "food",
+      "name": "麥當勞霸牛堡分享盒加購指定飲品買一送一",
+      "merchant": "麥當勞",
+      "channel": "in_store",
+      "region": "台灣適用餐廳",
+      "start": "2026-11-25T10:30:00+08:00",
+      "end": "2026-12-15",
+      "timezone": "Asia/Taipei",
+      "amount": null,
+      "conditions": [
+        "須先購買霸牛堡分享盒，指定飲品同品項、尺寸及冷熱",
+        "最多買5送5，部分門市未供應，歡樂送不適用，售完即止"
+      ],
+      "source": "https://www.mcdonalds.com/tw/zh-tw/whats-hot/1125bigarch.html",
+      "evidence": "issuer_published"
+    },
+    {
+      "id": "ptpacific-muji-abcmart-20261114",
+      "category": "department_store",
+      "name": "MUJI × ABC-MART 會館特賣",
+      "merchant": "屏東太平洋百貨",
+      "channel": "in_store",
+      "region": "屏東市",
+      "store": "屏東市中正路72號",
+      "start": "2026-11-14",
+      "end": "2026-12-06",
+      "timezone": "Asia/Taipei",
+      "amount": null,
+      "conditions": [
+        "官方活動列表有檔期；未列單品售價，不做比價"
+      ],
+      "source": "https://ptpacific-mall.com/index.html",
+      "evidence": "issuer_indexed_page"
+    },
+    {
+      "id": "kcg-christmas-golden-week-20261219",
+      "category": "kaohsiung_government_events",
+      "name": "高雄聖誕生活節：聖誕黃金周",
+      "merchant": "高雄市政府經濟發展局",
+      "channel": "event",
+      "region": "高雄市",
+      "store": "中央公園及周邊商圈",
+      "start": "2026-12-19",
+      "end": "2026-12-27",
+      "timezone": "Asia/Taipei",
+      "amount": null,
+      "conditions": [
+        "此筆是12月19日到27日的黃金周，不等於整個生活節檔期",
+        "供活動獨立資料庫去重，不寫進比價"
+      ],
+      "source": "https://kcginfo.kcg.gov.tw/News_Content.aspx?n=C527413F7300192A&s=A296D9D40439F7FD",
+      "evidence": "issuer_published"
+    }
+  ],
+  "recheck": [
+    {
+      "merchant": "momo購物網",
+      "name": "春風柔韌細緻抽取式衛生紙",
+      "channel": "online",
+      "category": "online_deals",
+      "comparisonKey": "spring-fine-110x72",
+      "source": "https://www.momoshop.com.tw/product/11341670",
+      "reason": "搜尋索引有同規格與1050元，但直接讀取商品頁受限，快照仍顯示舊出貨日。先不當現價或參與排名。"
+    },
+    {
+      "merchant": "Bic Camera／Kojima",
+      "name": "日本旅客免稅折扣券",
+      "category": "overseas",
+      "source": "https://www.taxfreeshops.jp/zhtw/shop/900000172/coupon/399",
+      "checkAgainst": "https://www.biccamera.com/bc/c/super/okaimono/oshiharai/taxfree/index.jsp",
+      "reason": "合作頁券面效期至 2026-12-31，但免稅規則已更新；折扣適用方式須交叉確認，既有海外資料仍由原檔遷移檢查。"
+    },
+    {
+      "merchant": "PChome 24h購物",
+      "name": "橘子工坊去油淨味碗盤洗滌液補充包",
+      "comparisonKey": "orange-house-degrease-dish-refill-500ml",
+      "category": "online_deals",
+      "source": "https://24h.pchome.com.tw/prod/DAAZ5X-A900FEKP4",
+      "reason": "原始頁未確認可用現價，不入比價排名。"
+    }
+  ],
+  "coverage": {
+    "online": "直接驗證全聯全電商、PChome 兩家，momo 等候複查",
+    "local": "全聯公開 DM，尚未逐門市複核",
+    "department_store": "屏東市一項官方活動索引，無商品價格",
+    "food": "麥當勞官網一項",
+    "overseas": "候選待驗，不增加正式資料",
+    "kaohsiung_government_events": "供獨立活動資料庫一項去重驗收"
+  }
+}
