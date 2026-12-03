@@ -1,0 +1,398 @@
+{
+  "schemaVersion": "buy-cheap-shipping.1",
+  "currency": "TWD",
+  "layout": {
+    "placement": "before_products",
+    "standardCopy": "在各通路區塊開頭顯示，單品不重複寫通路一般條款",
+    "productExceptions": "售價後僅另列該品的特殊配送／不同運費；含運欄保留標準試算或未確認"
+  },
+  "rates": [
+    {
+      "id": "pc",
+      "merchant": "PChome 24h購物",
+      "scope": "台灣網購；預設顯示台灣本島，限適用配送方式",
+      "checked": "2026-12-03",
+      "sources": [
+        "https://24h.pchome.com.tw/prod/DQAUGA-A900H2EGA",
+        "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2025032173/20172040102304501002.pdf#page=2"
+      ],
+      "modes": [
+        {
+          "id": "home",
+          "label": "本島常溫宅配",
+          "feeBelowThreshold": 75,
+          "freeFrom": 490,
+          "evidence": "official_threshold_and_government_fee",
+          "sources": [
+            "https://24h.pchome.com.tw/prod/DQAUGA-A900H2EGA",
+            "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2025032173/20172040102304501002.pdf#page=2"
+          ]
+        },
+        {
+          "id": "convenience",
+          "label": "常溫超商取貨",
+          "feeBelowThreshold": 55,
+          "freeFrom": 350,
+          "evidence": "official_threshold_and_government_fee",
+          "sources": [
+            "https://24h.pchome.com.tw/prod/DQAUGA-A900H2EGA",
+            "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2025032173/20172040102304501002.pdf#page=2"
+          ]
+        },
+        {
+          "id": "locker",
+          "label": "i 郵箱",
+          "feeBelowThreshold": null,
+          "freeFrom": 290,
+          "evidence": "threshold_only",
+          "sources": [
+            "https://24h.pchome.com.tw/prod/DQAUGA-A900H2EGA"
+          ]
+        },
+        {
+          "id": "outlying",
+          "label": "離島宅配",
+          "feeBelowThreshold": 100,
+          "freeFrom": 1000,
+          "evidence": "historical_reference",
+          "sources": [
+            "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2025032173/20172040102304501002.pdf#page=2"
+          ]
+        }
+      ],
+      "exceptions": [
+        "廠商直送、低溫、偏遠／離島、超材及需安裝商品另看商品頁或結帳；取貨方式必須在該商品下單時可選。"
+      ],
+      "note": "本島基本費用據 2025 年金管會調查回覆，免運門檻用現行官網商品頁核對；只做標準試算，不是結帳實收。離島列歷史參考，不自動計價。"
+    },
+    {
+      "id": "px",
+      "merchant": "全聯全電商",
+      "scope": "台灣網購；預設顯示台灣本島，限適用配送方式",
+      "checked": "2026-12-03",
+      "sources": [
+        "https://pxbox.es.pxmart.com.tw/product/25973",
+        "https://pxbox.es.pxmart.com.tw/product/184909",
+        "https://pxbox.es.pxmart.com.tw/product/13135"
+      ],
+      "modes": [
+        {
+          "id": "rapid",
+          "label": "宅配快配（標示快配的商品）",
+          "feeBelowThreshold": 80,
+          "freeFrom": 399,
+          "evidence": "confirmed",
+          "sources": [
+            "https://pxbox.es.pxmart.com.tw/product/25973",
+            "https://pxbox.es.pxmart.com.tw/product/184909"
+          ]
+        },
+        {
+          "id": "home",
+          "label": "一般宅配／廠配",
+          "feeBelowThreshold": null,
+          "freeFrom": null,
+          "evidence": "item_specific",
+          "sources": [
+            "https://pxbox.es.pxmart.com.tw/product/25973"
+          ]
+        }
+      ],
+      "exceptions": [
+        "只把 399／80 套用於標示快配的商品；標示宅配免運的箱購、廠配依該商品頁，不把快配套到小時達或實體門市。"
+      ],
+      "note": null
+    },
+    {
+      "id": "momo",
+      "merchant": "momo購物網",
+      "scope": "台灣網購；預設顯示台灣本島，限適用配送方式",
+      "checked": "2026-12-03",
+      "sources": [
+        "https://www.momoshop.com.tw/edm/cmmedm.jsp?faqid=2_3&n=1&npn=1vEJ0pCThDn9",
+        "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2025032173/20172040102304501002.pdf#page=2",
+        "https://www.momoshop.com.tw/shipping/023373?goodsCode=13613774",
+        "https://www.momoshop.com.tw/shipping/003959?goodsCode=15961559"
+      ],
+      "modes": [
+        {
+          "id": "home",
+          "label": "一般本島宅配基準",
+          "feeBelowThreshold": 75,
+          "freeFrom": 490,
+          "evidence": "official_standard_with_exceptions",
+          "sources": [
+            "https://www.momoshop.com.tw/edm/cmmedm.jsp?faqid=2_3&n=1&npn=1vEJ0pCThDn9",
+            "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2025032173/20172040102304501002.pdf#page=2"
+          ]
+        },
+        {
+          "id": "convenience",
+          "label": "超商取貨（不與廠商宅配累計）",
+          "feeBelowThreshold": null,
+          "freeFrom": null,
+          "evidence": "item_specific",
+          "sources": [
+            "https://www.momoshop.com.tw/shipping/023373?goodsCode=13613774"
+          ]
+        }
+      ],
+      "exceptions": [
+        "75 元／滿490 是一般基準，不是所有訂單。官方另有未滿490收70或100，以及滿499才免運的商品運費群組；以商品群組、配送方式及購物車為準。"
+      ],
+      "note": "商品未辨識到配送群組時，不將 75 元直接當實付。"
+    },
+    {
+      "id": "poya",
+      "merchant": "POYA寶雅線上買",
+      "scope": "台灣網購；預設顯示台灣本島，限適用配送方式",
+      "checked": "2026-12-03",
+      "sources": [
+        "https://www.poyabuy.com.tw/SalePage/Index/10432409",
+        "https://www.poyabuy.com.tw/SalePage/Index/12299003"
+      ],
+      "modes": [
+        {
+          "id": "home",
+          "label": "本島宅配",
+          "feeBelowThreshold": 100,
+          "freeFrom": 790,
+          "evidence": "confirmed",
+          "sources": [
+            "https://www.poyabuy.com.tw/SalePage/Index/10432409",
+            "https://www.poyabuy.com.tw/SalePage/Index/12299003"
+          ]
+        },
+        {
+          "id": "convenience",
+          "label": "超商取貨",
+          "feeBelowThreshold": 65,
+          "freeFrom": 490,
+          "evidence": "confirmed",
+          "sources": [
+            "https://www.poyabuy.com.tw/SalePage/Index/10432409",
+            "https://www.poyabuy.com.tw/SalePage/Index/12299003"
+          ]
+        },
+        {
+          "id": "store",
+          "label": "寶雅門市自取",
+          "feeBelowThreshold": 80,
+          "freeFrom": 290,
+          "evidence": "confirmed",
+          "sources": [
+            "https://www.poyabuy.com.tw/SalePage/Index/10432409",
+            "https://www.poyabuy.com.tw/SalePage/Index/12299003"
+          ]
+        }
+      ],
+      "exceptions": [
+        "離島、直送、大材積和限時免運檔期另計；以同款商品可選配送方式為準。"
+      ],
+      "note": null
+    },
+    {
+      "id": "cosmed",
+      "merchant": "康是美網購 eShop",
+      "scope": "台灣網購；預設顯示台灣本島，限適用配送方式",
+      "checked": "2026-12-03",
+      "sources": [
+        "https://shop.cosmed.com.tw/SalePage/Index/11013823",
+        "https://shop.cosmed.com.tw/SalePage/Index/12323968"
+      ],
+      "modes": [
+        {
+          "id": "home",
+          "label": "一般宅配",
+          "feeBelowThreshold": 100,
+          "freeFrom": 799,
+          "evidence": "confirmed",
+          "sources": [
+            "https://shop.cosmed.com.tw/SalePage/Index/11013823",
+            "https://shop.cosmed.com.tw/SalePage/Index/12323968"
+          ]
+        },
+        {
+          "id": "convenience",
+          "label": "7-ELEVEN 取貨",
+          "feeBelowThreshold": 70,
+          "freeFrom": 399,
+          "evidence": "confirmed",
+          "sources": [
+            "https://shop.cosmed.com.tw/SalePage/Index/11013823",
+            "https://shop.cosmed.com.tw/SalePage/Index/12323968"
+          ]
+        },
+        {
+          "id": "store",
+          "label": "康是美門市自取",
+          "feeBelowThreshold": 70,
+          "freeFrom": 288,
+          "evidence": "confirmed",
+          "sources": [
+            "https://shop.cosmed.com.tw/SalePage/Index/11013823",
+            "https://shop.cosmed.com.tw/SalePage/Index/12323968"
+          ]
+        }
+      ],
+      "exceptions": [
+        "限適用商品，預購、廠商直送及箱購以個別頁面說明；門市自取是倉庫配貨到店，不是門市現貨。"
+      ],
+      "note": null
+    },
+    {
+      "id": "watsons",
+      "merchant": "屈臣氏網路商店",
+      "scope": "台灣網購；預設顯示台灣本島，限適用配送方式",
+      "checked": "2026-12-03",
+      "sources": [
+        "https://www.watsons.com.tw/ec-homedelivery-express",
+        "https://www.watsons.com.tw/clickandcollect",
+        "https://www.watsons.com.tw/terms-conditions"
+      ],
+      "modes": [
+        {
+          "id": "home",
+          "label": "一般宅配",
+          "feeBelowThreshold": null,
+          "freeFrom": 688,
+          "evidence": "threshold_indexed",
+          "sources": [
+            "https://www.watsons.com.tw/ec-homedelivery-express"
+          ]
+        },
+        {
+          "id": "convenience",
+          "label": "超商取貨",
+          "feeBelowThreshold": null,
+          "freeFrom": 488,
+          "evidence": "threshold_indexed",
+          "sources": [
+            "https://www.watsons.com.tw/ec-homedelivery-express"
+          ]
+        },
+        {
+          "id": "store",
+          "label": "一般門市取貨",
+          "feeBelowThreshold": null,
+          "freeFrom": 290,
+          "evidence": "threshold_indexed",
+          "sources": [
+            "https://www.watsons.com.tw/ec-homedelivery-express"
+          ]
+        },
+        {
+          "id": "store_fast",
+          "label": "門市快速取貨",
+          "feeBelowThreshold": null,
+          "freeFrom": 290,
+          "evidence": "threshold_only",
+          "sources": [
+            "https://www.watsons.com.tw/clickandcollect"
+          ]
+        },
+        {
+          "id": "express",
+          "label": "1 小時閃電送",
+          "feeBelowThreshold": null,
+          "freeFrom": 688,
+          "evidence": "threshold_only",
+          "sources": [
+            "https://www.watsons.com.tw/ec-homedelivery-express"
+          ]
+        }
+      ],
+      "exceptions": [
+        "未滿門檻金額仍待用現行官方結帳條款核實。快取依門市與庫存，閃電送依收件地址；不混用舊版活動費率。"
+      ],
+      "note": null
+    },
+    {
+      "id": "carrefour",
+      "merchant": "家樂福／萬家福線上購物",
+      "scope": "台灣網購；預設顯示台灣本島，限適用配送方式",
+      "checked": "2026-12-03",
+      "sources": [
+        "https://online.carrefour.com.tw/zh/samsung%E4%B8%89%E6%98%9F/4404493200101.html"
+      ],
+      "modes": [
+        {
+          "id": "home",
+          "label": "一般訂單基本配送",
+          "feeBelowThreshold": 100,
+          "freeFrom": 800,
+          "evidence": "merchant_terms_recheck",
+          "sources": [
+            "https://online.carrefour.com.tw/zh/samsung%E4%B8%89%E6%98%9F/4404493200101.html"
+          ]
+        }
+      ],
+      "exceptions": [
+        "已查到一般訂單條款；專館、超材、超重、大型家電及安裝可能另加價，且不保證適用一般免運。實際上架前重新核對更名後網站結帳。"
+      ],
+      "note": null
+    },
+    {
+      "id": "costco",
+      "merchant": "Costco 好市多線上購物",
+      "scope": "台灣網購；預設顯示台灣本島，限適用配送方式",
+      "checked": "2026-12-03",
+      "sources": [
+        "https://www.costco.com.tw/terms-conditions-order%20",
+        "https://www.costco.com.tw/terms-conditions-order",
+        "https://www.costco.com.tw/AboutUsOverview"
+      ],
+      "modes": [
+        {
+          "id": "home",
+          "label": "依商品標示是否含運",
+          "feeBelowThreshold": null,
+          "freeFrom": null,
+          "evidence": "included_if_item_says_so",
+          "sources": [
+            "https://www.costco.com.tw/terms-conditions-order%20"
+          ]
+        }
+      ],
+      "exceptions": [
+        "商品價若明列含運，不重加費用；其他加價、安裝或離島配送依商品頁，須具會員資格。"
+      ],
+      "note": null
+    },
+    {
+      "id": "simple",
+      "merchant": "GO 美廉",
+      "scope": "台灣網購；預設顯示台灣本島，限適用配送方式",
+      "checked": "2026-12-03",
+      "sources": [
+        "https://goshopping.simplemart.com.tw/productpagealchol?id=S81010085&plid="
+      ],
+      "modes": [
+        {
+          "id": "home",
+          "label": "宅配（費率待複查）",
+          "feeBelowThreshold": null,
+          "freeFrom": null,
+          "evidence": "item_specific",
+          "sources": [
+            "https://goshopping.simplemart.com.tw/"
+          ]
+        },
+        {
+          "id": "store",
+          "label": "門市取貨（費率待複查）",
+          "feeBelowThreshold": null,
+          "freeFrom": null,
+          "evidence": "item_specific",
+          "sources": [
+            "https://goshopping.simplemart.com.tw/"
+          ]
+        }
+      ],
+      "exceptions": [
+        "公開商品條款可見門市取貨，未查到足以套用全站的固定未滿費用或免運門檻；不估算。"
+      ],
+      "note": null
+    }
+  ]
+}
