@@ -17,7 +17,7 @@ export function headerFor(data, merchant) {
     if (m.evidence === "included_if_item_says_so") return m.label + "；以商品頁為準";
     if (!fee && !threshold) return m.label + "：依商品或結帳";
     return m.label + "：" + (threshold ? "滿 " + threshold + "免運" : "") +
-      (fee ? (threshold ? "，未滿 " : "") + fee : "，未滿費用待確認");
+      (fee ? (threshold ? "，未滿收 " : "") + fee : "，未滿費用待確認");
   });
   return { placement:"before_products", merchant:p.merchant, checked:p.checked,
     text:lines.join("｜"), sources:p.sources, notes:[...p.exceptions,...(p.note?[p.note]:[])] };
@@ -43,4 +43,9 @@ export function quoteShipping(data, product, selection = {}) {
   if (!money(fee)) return unknown();
   const estimated = chosen.evidence !== "confirmed";
   return {fee,total:subtotal+fee,estimated,inlineNote:null,rankable:!estimated};
+}
+
+export function productPriceLine(product, quote) {
+  if (!money(product.price)) return "價格待確認";
+  return fmt(product.price) + (quote?.inlineNote ? "｜" + quote.inlineNote : "");
 }
