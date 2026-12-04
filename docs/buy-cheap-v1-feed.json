@@ -66,7 +66,6 @@
     {"id":"books-0011039851","productGroup":"book-9786264199926","comparisonKey":"isbn-9786264199926-paperback","name":"日花閃爍：台語的美麗詞彙與一百首詩","brand":null,"merchant":"博客來","merchantSku":"0011039851","isbn":"9786264199926","channel":"online","region":"台灣本島一般配送","store":null,"pack":{"packs":1,"format":"平裝"},"price":355,"currency":"TWD","merchantReferencePrice":450,"shipping":{"mode":"convenience_store","singleOrder":0,"freeFrom":350,"display":"臺灣本島一般 7-ELEVEN 取貨未滿 350 元加 50 元；免運依折後實付及配送資格。","source":"https://www.books.com.tw/web/sys_qalist/qa_29_33/0?loc=000_033","evidence":"official_standard_rates","otherModes":[{"mode":"home","singleOrder":75,"freeFrom":1000,"source":"https://www.books.com.tw/web/sys_qalist/qa_29_33/0?loc=000_033"}]},"singleOrderTotal":355,"promotion":{"type":"direct_sale","start":null,"end":"2026-12-08","conditions":["紙本單購頁面優惠價，不含另列的折價券、點數回饋或套組優惠"],"requiresCoupon":false},"availability":"online_stock_unverified","checked":"2026-12-04T19:29:33+08:00","evidence":"live_public_product_page","source":"https://www.books.com.tw/products/0011039851?loc=P_E261102000000186_title_010","priceDisplay":"355 元；依一般 7-ELEVEN 取貨試算 355 元（庫存及配送資格未於結帳確認）"}
   ],
   "campaigns": [
-    {"id":"px-spring-100x8-bogo-20261120","category":"local_deals","name":"春風抽取式衛生紙 100抽×8包買一送一","merchant":"全聯","region":"高雄市及屏東市適用門市待門市核對","channel":"in_store","start":"2026-11-20","end":"2026-12-03","timezone":"Asia/Taipei","amount":176,"quantity":2,"conditions":["兩串共176元，每串88元","不保證個別門市庫存或資格，依官方檔期"],"source":"https://www.pxmart.com.tw/campaign/life-will/classification/%E5%AE%B6%E7%94%A8%E7%B4%99%E5%93%81%E3%80%81%E8%A1%9B%E7%94%9F%E6%A3%89","evidence":"issuer_published"},
     {"id":"pc-DAAG0W-A90091Z2L-buy2-off100-20260929","category":"online_deals","name":"春風山茶花 72包箱購：指定品任選2件現折100","merchant":"PChome 24h購物","channel":"online","region":"台灣","start":"2026-09-29","end":"2026-12-27","timezone":"Asia/Taipei","amount":null,"discountAmount":100,"quantity":2,"conditions":["兩件符合活動資格才現折，不能寫成單箱減100","單箱頁面售價999元；不以平台券、點數或信用卡回饋計算"],"source":"https://24h.pchome.com.tw/prod/DAAG0W-A90091Z2L","evidence":"live_public_product_page","checked":"2026-12-03T21:33:47+08:00"},
     {"id":"mcd-bigarch-drinks-20261125","category":"food","name":"麥當勞霸牛堡分享盒加購指定飲品買一送一","merchant":"麥當勞","channel":"in_store","region":"台灣適用餐廳","start":"2026-11-25T10:30:00+08:00","end":"2026-12-15","timezone":"Asia/Taipei","amount":null,"conditions":["須先購買霸牛堡分享盒，指定飲品同品項、尺寸及冷熱","最多買5送5，部分門市未供應，歡樂送不適用，售完即止"],"source":"https://www.mcdonalds.com/tw/zh-tw/whats-hot/1125bigarch.html","evidence":"issuer_published"},
     {"id":"ptpacific-muji-abcmart-20261114","category":"department_store","name":"MUJI × ABC-MART 會館特賣","merchant":"屏東太平洋百貨","channel":"in_store","region":"屏東市","store":"屏東市中正路72號","start":"2026-11-14","end":"2026-12-06","timezone":"Asia/Taipei","amount":null,"conditions":["官方活動列表有檔期；未列單品售價，不做比價"],"source":"https://ptpacific-mall.com/index.html","evidence":"issuer_indexed_page"},
@@ -142,7 +141,11 @@
     {"id":"feds-kh-gu-women-puffy-cardigan-20261204","category":"department_store","channel":"in_store","region":"高雄市苓雅區","availability":"branch_stock_unverified","timezone":"Asia/Taipei","currency":"TWD","evidence":"issuer_published","checked":"2026-12-04T22:31:05+08:00","name":"GU 女裝 Puffy 蓬鬆柔軟圓領針織外套","merchant":"GU","store":"高雄大遠百 4F GU","start":"2026-12-04","end":"2026-12-10","amount":590,"merchantReferencePrice":690,"quantity":1,"conditions":["高雄大遠百 4 樓館內公告；不由此推斷其他店","限公告指定款式；庫存、顏色、尺寸未查","不計社群贈品或會員抽獎"],"source":"https://aws.feds.com.tw/store/50/Event/Detail/33655?EntryPoint=activity_list_web&Source=Website"},
     {"id":"feds-kh-gu-men-puffy-vneck-20261204","category":"department_store","channel":"in_store","region":"高雄市苓雅區","availability":"branch_stock_unverified","timezone":"Asia/Taipei","currency":"TWD","evidence":"issuer_published","checked":"2026-12-04T22:31:05+08:00","name":"GU 男裝 Puffy 蓬鬆柔軟 V 領開襟外套","merchant":"GU","store":"高雄大遠百 4F GU","start":"2026-12-04","end":"2026-12-10","amount":590,"merchantReferencePrice":690,"quantity":1,"conditions":["高雄大遠百 4 樓館內公告；不由此推斷其他店","限公告指定款式；庫存、顏色、尺寸未查","不計社群贈品或會員抽獎"],"source":"https://aws.feds.com.tw/store/50/Event/Detail/33655?EntryPoint=activity_list_web&Source=Website"},
     {"id":"feds-kh-gu-women-baggy-jeans-20261204","category":"department_store","channel":"in_store","region":"高雄市苓雅區","availability":"branch_stock_unverified","timezone":"Asia/Taipei","currency":"TWD","evidence":"issuer_published","checked":"2026-12-04T22:31:05+08:00","name":"GU 女裝 Baggy 牛仔寬褲","merchant":"GU","store":"高雄大遠百 4F GU","start":"2026-12-04","end":"2026-12-10","amount":690,"merchantReferencePrice":990,"quantity":1,"conditions":["高雄大遠百 4 樓館內公告；不由此推斷其他店","限公告指定款式；庫存、顏色、尺寸未查","不計社群贈品或會員抽獎"],"source":"https://aws.feds.com.tw/store/50/Event/Detail/33655?EntryPoint=activity_list_web&Source=Website"},
-    {"id":"feds-kh-nitori-select-90-20261202","category":"department_store","channel":"in_store","region":"高雄市苓雅區","availability":"branch_stock_unverified","timezone":"Asia/Taipei","currency":"TWD","evidence":"issuer_published","checked":"2026-12-04T22:31:05+08:00","name":"宜得利家居年末感謝祭指定品 9 折","merchant":"宜得利家居","store":"高雄大遠百 10F 宜得利家居","start":"2026-12-02","end":"2026-12-28","amount":null,"conditions":["限公告指定家具、家飾、發熱寢具及保暖用品，非全店通用","實際售價及庫存未核實，不列單品比價"],"source":"https://origin.feds.com.tw/tw/52/Event/Detail/33671?EntryPoint=activity_list_web&Source=Website"}
+    {"id":"feds-kh-nitori-select-90-20261202","category":"department_store","channel":"in_store","region":"高雄市苓雅區","availability":"branch_stock_unverified","timezone":"Asia/Taipei","currency":"TWD","evidence":"issuer_published","checked":"2026-12-04T22:31:05+08:00","name":"宜得利家居年末感謝祭指定品 9 折","merchant":"宜得利家居","store":"高雄大遠百 10F 宜得利家居","start":"2026-12-02","end":"2026-12-28","amount":null,"conditions":["限公告指定家具、家飾、發熱寢具及保暖用品，非全店通用","實際售價及庫存未核實，不列單品比價"],"source":"https://origin.feds.com.tw/tw/52/Event/Detail/33671?EntryPoint=activity_list_web&Source=Website"},
+    {"id":"eda-kaditea-yuzu-tiramisu-20261127","channel":"in_store","region":"高雄市大樹區","timezone":"Asia/Taipei","currency":"TWD","availability":"branch_stock_unverified","evidence":"official_dm_text","checked":"2026-12-05T01:24:17+08:00","category":"food","name":"柚皮紅茶一杯＋提拉米蘇一份","merchant":"卡帝本植茶研所","store":"義大世界購物廣場卡帝門市","start":"2026-11-27","end":"2026-12-27","amount":198,"merchantReferencePrice":220,"quantity":1,"conditions":["限一杯茶加一份甜點的指定組合；不拆成單品優惠價","檔期依義大週年慶封面，現場供應未核實"],"source":"https://www.edamall.com.tw/uploads/dm_pdf/2/28cf8138bd4245199d75f0a0deca1493.pdf#page=45"},
+    {"id":"eda-saboten-seafood-duo-20261126","channel":"in_store","region":"高雄市大樹區","timezone":"Asia/Taipei","currency":"TWD","availability":"branch_stock_unverified","evidence":"official_dm_text","checked":"2026-12-05T01:24:17+08:00","category":"food","name":"勝博殿豪華海陸雙人套餐","merchant":"勝博殿","store":"義大世界購物廣場 C 區 3F 勝博殿","start":"2026-11-26","end":"2026-12-13","amount":1280,"quantity":2,"conditions":["雙人套餐整組 1,280 元、另收 10% 服務費，按公告價試算合計 1,408 元","排除另列的後次抵用券及首四日已過期加購；供應未核實"],"source":"https://www.edamall.com.tw/uploads/dm_pdf/2/28cf8138bd4245199d75f0a0deca1493.pdf#page=46"},
+    {"id":"eda-kurisan-daypack-20261127","channel":"in_store","region":"高雄市大樹區","timezone":"Asia/Taipei","currency":"TWD","availability":"branch_stock_unverified","evidence":"official_dm_text","checked":"2026-12-05T01:24:17+08:00","category":"department_store","name":"KURISAN 多機輕量後背包","merchant":"KURISAN","store":"義大世界購物廣場 C 區 B1 KURISAN","start":"2026-11-27","end":"2026-12-27","amount":1000,"merchantReferencePrice":3299,"quantity":1,"conditions":["限型錄刊登款，未公布型號、門市現貨；僅列本店型錄價，不與其他後背包合併","日期採型錄檔期，單品未另列效期；不計券與點數"],"source":"https://www.edamall.com.tw/uploads/dm_pdf/2/28cf8138bd4245199d75f0a0deca1493.pdf#page=45"},
+    {"id":"eda-gseven-soundcore-liberty5-20261127","channel":"in_store","region":"高雄市大樹區","timezone":"Asia/Taipei","currency":"TWD","availability":"branch_stock_unverified","evidence":"official_dm_text","checked":"2026-12-05T01:24:17+08:00","category":"department_store","name":"soundcore Liberty 5 降噪真無線耳機","merchant":"集雅社","store":"義大世界購物廣場 A 區 4F 集雅社","start":"2026-11-27","end":"2026-12-27","amount":2990,"merchantReferencePrice":3490,"quantity":1,"conditions":["限型錄列出的 Liberty 5；價格是實體 Outlet 刊登價，門市庫存及顏色未核實","日期採型錄檔期，單品未另列效期；不計券與點數"],"source":"https://www.edamall.com.tw/uploads/dm_pdf/2/28cf8138bd4245199d75f0a0deca1493.pdf#page=45"}
   ],
   "recheck": [
     {
@@ -181,30 +184,29 @@
   "coverage": {
     "online": "全聯全電商、PChome、寶雅、康是美皆有原始商品頁報價；屈臣氏直讀 403，未進比價。 新增好市多 4 筆原始商品頁含運售價；無確定活動價未標特價。",
     "local": "全聯生活誌 Vol.299 已補入紙品、米油與清潔；保留大全聯、康是美、寶雅選品。各門市庫存未逐店查。",
-    "department_store": "屏東太平洋原紀錄不刷新；高雄大遠百 GU 五款公告價及宜得利指定折扣；贈品及未核實單品不計比價。",
+    "department_store": "屏東太平洋原紀錄不刷新；高雄大遠百 GU 五款公告價及宜得利指定折扣；贈品及未核實單品不計比價。 義大世界已核對週年慶型錄第45、46頁選品，非掃完整份。",
     "food": "麥當勞及摩斯漢堡各有官方優惠；摩斯免外送費須符合非早餐與門市外送範圍。",
     "overseas": "新增大丸心齋橋官網可核實的公開旅客折扣；未把未公布的期限當長期或免稅折抵。",
     "kaohsiung_government_events": "供獨立活動資料庫一項去重驗收"
   },
   "lastScan": {
-    "runId": "2026-12-04T14:26:13Z",
-    "checked": "2026-12-04T22:31:05+08:00",
+    "runId": "2026-12-04T17:26:13Z",
+    "checked": "2026-12-05T01:24:17+08:00",
     "onlineVerifiedNew": 0,
-    "onlineVerifiedChanged": 1,
-    "campaignsVerifiedNew": 6,
+    "campaignsVerifiedNew": 4,
+    "campaignsRemovedAfterRetention": 1,
     "newSources": [
-      "高雄大遠百 GU 與宜得利家居活動詳頁"
+      "義大世界購物廣場週年慶型錄 封面、原始 PDF 第45、46頁"
     ],
     "tracked": [
-      "全聯全電商春風 110 抽×12 包頁面改列 160 元，快配單買標準運費 80 元，合計試算 240 元，未計不明下單折",
-      "PChome 同規格 165 元維持，運費不以零估算；全聯橘子工坊補充包 129 元維持",
-      "康是美 12/4–12/6 官方檔期仍可讀，庫存未查。全聯前期買一送一不續用",
-      "GU 高雄大遠百 4F 核對五款 12/4–12/10；宜得利高雄大遠百 10F 指定品 9 折至 12/28"
+      "義大新增兩筆套組、後背包和耳機；勝博殿 12/13 止另收一成，與首四日優惠分開",
+      "全聯 12/3 買送已過紅燈保留 24 小時，移出候選現行活動，Git 留存",
+      "康是美 12/4–12/6 官方門市檔期維持；全聯春風 160 元維持，未見下單折額"
     ],
     "notPublished": [
-      "屏東太平洋官網無可讀條款，原紀錄不刷新；屈臣氏型錄連結內容不一致",
-      "寶雅加價購未核實完整條款及適用主品；LOPIA 促銷找不到官方詳情，不採二手轉載",
-      "未掃商家不視為無優惠；高雄市府活動分流"
+      "屏東太平洋首頁無可讀內容；博客來《日花閃爍》原頁本輪未讀回，不刷新或修改價格",
+      "義大平台券、信用卡、點數及過期首四日促銷排除；新光三越左營本輪只核對型錄索引，未列單品",
+      "未逐家、逐店掃遍；高雄市府活動分流"
     ],
     "target": "候選分支，非正式站"
   }
