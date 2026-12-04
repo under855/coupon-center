@@ -4649,6 +4649,56 @@
       "evidence": "issuer_published",
       "checked": "2026-12-05T04:28:36+08:00",
       "availability": "branch_stock_unverified"
+    },
+    {
+      "category": "local_deals",
+      "merchant": "IKEA 宜家家居",
+      "channel": "in_store",
+      "region": "臺灣門市",
+      "store": null,
+      "start": "2026-12-01",
+      "end": "2026-12-30",
+      "timezone": "Asia/Taipei",
+      "amount": null,
+      "currency": "TWD",
+      "quantity": null,
+      "eligibility": "IKEA Family 免費會員",
+      "source": "https://www.ikea.com.tw/zh/family/offer",
+      "checked": "2026-12-05T07:23:00+08:00",
+      "evidence": "issuer_published",
+      "availability": "branch_stock_unverified",
+      "id": "ikea-family-plush85-20261201",
+      "name": "IKEA 填充玩具會員價 85 折",
+      "conditions": [
+        "須為 IKEA Family 宜家卡會員；是會員直接折扣，不含新卡券、滿額回贈或指定付款。",
+        "以各店與官網實際標示為準；未核實高雄門市各款現貨、網購單品價格或運費，不列含運比價。",
+        "限填充玩具；不延伸至所有兒童玩具。"
+      ]
+    },
+    {
+      "category": "local_deals",
+      "merchant": "IKEA 宜家家居",
+      "channel": "in_store",
+      "region": "臺灣門市",
+      "store": null,
+      "start": "2026-12-01",
+      "end": "2026-12-30",
+      "timezone": "Asia/Taipei",
+      "amount": null,
+      "currency": "TWD",
+      "quantity": null,
+      "eligibility": "IKEA Family 免費會員",
+      "source": "https://www.ikea.com.tw/zh/family/offer",
+      "checked": "2026-12-05T07:23:00+08:00",
+      "evidence": "issuer_published",
+      "availability": "branch_stock_unverified",
+      "id": "ikea-family-selected-home85-20261201",
+      "name": "IKEA 精選沙發、餐桌椅與暖被會員價 85 折起",
+      "conditions": [
+        "須為 IKEA Family 宜家卡會員；是會員直接折扣，不含新卡券、滿額回贈或指定付款。",
+        "以各店與官網實際標示為準；未核實高雄門市各款現貨、網購單品價格或運費，不列含運比價。",
+        "只限指定沙發、餐桌椅及暖被／特暖被；並非每件都 85 折。"
+      ]
     }
   ],
   "recheck": [
@@ -4687,30 +4737,29 @@
   ],
   "coverage": {
     "online": "全聯全電商、PChome、寶雅、康是美皆有原始商品頁報價；屈臣氏直讀 403，未進比價。 新增好市多 4 筆原始商品頁含運售價；無確定活動價未標特價。",
-    "local": "全聯生活誌 Vol.299 已補入紙品、米油與清潔；保留大全聯、康是美、寶雅選品。各門市庫存未逐店查。",
+    "local": "全聯生活誌 Vol.299 已補入紙品、米油與清潔；保留大全聯、康是美、寶雅選品。各門市庫存未逐店查。 IKEA 官方會員檔期只列品類直接折扣，不推算單品價格。",
     "department_store": "屏東太平洋原紀錄不刷新；高雄大遠百 GU 五款公告價及宜得利指定折扣；贈品及未核實單品不計比價。 義大世界已核對週年慶型錄第45、46頁選品，非掃完整份。 漢神百貨成功店已查單品及套組公開選品，不是全櫃庫存或全份型錄。",
     "food": "麥當勞及摩斯漢堡各有官方優惠；摩斯免外送費須符合非早餐與門市外送範圍。",
     "overseas": "新增大丸心齋橋官網可核實的公開旅客折扣；未把未公布的期限當長期或免稅折抵。",
     "kaohsiung_government_events": "供獨立活動資料庫一項去重驗收"
   },
   "lastScan": {
-    "runId": "2026-12-04T20:26:13Z",
-    "checked": "2026-12-05T04:28:36+08:00",
+    "runId": "2026-12-04T23:26:13Z",
+    "checked": "2026-12-05T07:23:00+08:00",
     "onlineVerifiedNew": 0,
-    "campaignsVerifiedNew": 4,
+    "campaignsVerifiedNew": 2,
     "campaignsRemovedAfterRetention": 0,
     "newSources": [
-      "漢神百貨成功店 2026 週年慶官方美妝公告及全館檔期"
+      "IKEA 臺灣宜家卡官方選品活動"
     ],
     "tracked": [
-      "YSL 單品與三組保養／底妝直接特價；期限只採全館檔期上限，庫存未核實",
-      "全聯全電商春風 160 元，快配未滿 399 元加 80 元，未見公開下單折額",
-      "博客來一般紙本 355 元至 12/8，商品頁及活動頁一致，未核實庫存；不以有聲或十刷限量版的頁面替代"
+      "康是美 12/4–12/6 官方公告仍可讀，限實體且售完為止；既有價格不變",
+      "IKEA 12/1–12/30：填充玩具會員價 85 折，指定家具及暖被 85 折起"
     ],
     "notPublished": [
-      "漢神首四日套組已過期；電子券、點數與信用卡回饋未納入",
-      "義大第 37 頁文字僅作線索，本輪未更新；屏東環球本輪未取得可核實品項",
-      "未逐商家、逐店全面掃描；高雄市府活動分流"
+      "屏東太平洋官網無可讀內容；不刷新或刪舊資料",
+      "IKEA 未核實單品現價及高雄庫存；銀行回饋、購物金、折價券不納入",
+      "高雄大遠百銀行回饋與電子券排除；本輪未掃遍各店"
     ],
     "target": "候選分支，非正式站"
   }
