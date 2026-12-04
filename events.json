@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "events": [
     {
       "id": "kh2026-christmas",
@@ -14,6 +14,18 @@
       "source": "https://khh.travel/zh-tw/event/calendardetail/8235/"
     },
     {
+      "id": "kh2026-sugar",
+      "name": "橋頭糖藝文化節－橋糖喜事",
+      "start": "2026-12-01",
+      "end": "2026-12-20",
+      "hours": "",
+      "district": "橋頭區",
+      "venue": "橋頭糖廠",
+      "fee": "依公告",
+      "type": "文化節",
+      "source": "https://kcginfo.kcg.gov.tw/pda/active.aspx"
+    },
+    {
       "id": "kh2026-eslite",
       "name": "誠品禮物市集・貓步漫遊",
       "start": "2026-12-03",
@@ -24,6 +36,18 @@
       "fee": "依公告",
       "type": "文創市集",
       "source": "https://www.accupass.com/search?q=%E5%B8%82%E9%9B%86%E8%A1%A8%E6%BC%94"
+    },
+    {
+      "id": "kh2026-hakka",
+      "name": "客家還福活動",
+      "start": "2026-12-03",
+      "end": "2026-12-20",
+      "hours": "",
+      "district": "三民區",
+      "venue": "新客家文化園區文物館",
+      "fee": "依公告",
+      "type": "文化",
+      "source": "https://kcginfo.kcg.gov.tw/pda/active.aspx"
     },
     {
       "id": "kh2026-open",
@@ -74,6 +98,30 @@
       "source": "https://khh.travel/zh-tw/event/calendardetail/8248/"
     },
     {
+      "id": "kh2026-pig",
+      "name": "小豬探3：小露營大驚奇",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "hours": "13:00、16:30",
+      "district": "鳳山區",
+      "venue": "衛武營",
+      "fee": "售票",
+      "type": "親子表演",
+      "source": "https://membercenter.npac-weiwuying.org/calendar?catalog=5aec418cb01ea6000520f635&lang=zh&t=202612&type=program"
+    },
+    {
+      "id": "kh2026-radish",
+      "name": "美濃白玉蘿蔔辦桌宴",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "hours": "",
+      "district": "美濃區",
+      "venue": "美濃區公所前廣場",
+      "fee": "依公告",
+      "type": "美食文化",
+      "source": "https://kcginfo.kcg.gov.tw/pda/active.aspx"
+    },
+    {
       "id": "kh2026-sake",
       "name": "下酒祭 FEAT.日本",
       "start": "2026-12-05",
@@ -84,6 +132,18 @@
       "fee": "依公告",
       "type": "美食音樂市集",
       "source": "https://khh.travel/zh-tw/event/calendardetail/8169/"
+    },
+    {
+      "id": "kh2026-seafood",
+      "name": "戀戀蚵仔寮海鮮節",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "hours": "",
+      "district": "梓官區",
+      "venue": "蚵子寮漁港",
+      "fee": "依公告",
+      "type": "美食節",
+      "source": "https://kcginfo.kcg.gov.tw/pda/active.aspx"
     },
     {
       "id": "kh2026-tree",
@@ -98,16 +158,64 @@
       "source": "https://kcginfo.kcg.gov.tw/pda/active_content.aspx?s=9CF4A763AF003B88"
     },
     {
+      "id": "kh2026-temple",
+      "name": "旗山天后宮暨鹿港天后宮聯合遶境大典",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "hours": "",
+      "district": "旗山區",
+      "venue": "旗山天后宮、旗山體育場",
+      "fee": "依公告",
+      "type": "民俗文化",
+      "source": "https://kcginfo.kcg.gov.tw/pda/active.aspx"
+    },
+    {
+      "id": "kh2026-youth",
+      "name": "漾我青春才藝秀－琴響夢幻系列11",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "hours": "",
+      "district": "小港區",
+      "venue": "高雄市立社會教育館露天劇場",
+      "fee": "依公告",
+      "type": "表演",
+      "source": "https://kcginfo.kcg.gov.tw/pda/active.aspx"
+    },
+    {
       "id": "kh2026-stu",
       "name": "樹德科技大學復古市集",
       "start": "2026-12-08",
       "end": "2026-12-10",
-      "hours": "",
+      "hours": "各日場次依主辦公告",
       "district": "燕巢區",
-      "venue": "樹德科技大學",
+      "venue": "樹德科技大學校內紅磚道",
       "fee": "依公告",
       "type": "復古二手市集",
       "source": "https://17847market.com.tw/%E3%80%90%E9%AB%98%E9%9B%84%E3%80%91-12-812-10-%E6%A8%B9%E5%BE%B7%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8%E5%BE%A9%E5%8F%A4%E5%B8%82%E9%9B%86/"
+    },
+    {
+      "id": "kh2026-opera",
+      "name": "南都幽靈夜譚",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "hours": "每日14:30",
+      "district": "鳳山區",
+      "venue": "衛武營歌劇院",
+      "fee": "售票",
+      "type": "歌仔戲",
+      "source": "https://membercenter.npac-weiwuying.org/calendar?catalog=5aec418cb01ea6000520f635&lang=zh&t=202612&type=program"
+    },
+    {
+      "id": "kh2026-redbean",
+      "name": "大寮紅豆花田季",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "hours": "12/12 10:00起，12/13 16:00結束",
+      "district": "大寮區",
+      "venue": "捷運大寮站1號出口前廣場",
+      "fee": "依公告",
+      "type": "親子市集",
+      "source": "https://kcginfo.kcg.gov.tw/pda/active_content.aspx?s=9E95B4D89190C0B7"
     },
     {
       "id": "kh2026-gold",
@@ -134,13 +242,25 @@
       "source": "https://linkgoods.com/thejoymarket"
     },
     {
+      "id": "kh2026-minghua",
+      "name": "明華園總團《烏龍天下》",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "hours": "每日14:30",
+      "district": "鳳山區",
+      "venue": "衛武營歌劇院",
+      "fee": "售票",
+      "type": "歌仔戲",
+      "source": "https://membercenter.npac-weiwuying.org/calendar?catalog=5aec418cb01ea6000520f635&lang=zh&t=202612&type=program"
+    },
+    {
       "id": "kh2026-joy2",
       "name": "樂居市集・小駅聚會",
       "start": "2026-12-25",
       "end": "2026-12-27",
-      "hours": "",
+      "hours": "12:00–18:00",
       "district": "三民區",
-      "venue": "高雄火車站",
+      "venue": "墨凡・高雄駅一番街美食街旁（南側B2）",
       "fee": "依公告",
       "type": "特色市集",
       "source": "https://linkgoods.com/thejoymarket"
