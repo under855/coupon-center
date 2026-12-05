@@ -2899,6 +2899,182 @@
       "evidence": "live_public_product_page",
       "source": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/One-Fresh-Cup-Brazil-Cerrado-Drip-Coffee-11-g-X-50-Count/p/37742",
       "priceDisplay": "615 元（原始商品頁可見含運報價，非已核實折後價）"
+    },
+    {
+      "id": "711go-271881",
+      "productGroup": "thermos-sanrio-food-jar-710ml",
+      "comparisonKey": "thermos-sanrio-food-jar-710ml",
+      "name": "THERMOS 膳魔師 美樂蒂與酷洛米週年紀念保溫食物罐 710 mL",
+      "brand": "膳魔師",
+      "merchant": "7-ELEVEN i預購",
+      "merchantSku": "271881",
+      "channel": "online",
+      "region": "台灣本島適用地址",
+      "store": null,
+      "pack": {
+        "units": 1,
+        "millilitersPerUnit": 710
+      },
+      "price": 899,
+      "currency": "TWD",
+      "merchantReferencePrice": 2600,
+      "shipping": {
+        "mode": "home",
+        "singleOrder": 0,
+        "freeFrom": null,
+        "display": "商品頁配送條款明列免運；以本島常溫宅配及結帳可用地址為準。商品頁另列店取，門市依結帳顯示。",
+        "evidence": "item_page_free_shipping_terms"
+      },
+      "singleOrderTotal": 899,
+      "promotion": {
+        "type": "direct_sale",
+        "start": null,
+        "end": null,
+        "conditions": [
+          "原始商品頁售價與雙十二檔期頁的標示特價一致；商品頁未明列個別價格截止日，不以活動檔期推定。",
+          "活動限 uniopen 會員；不計點數、聯名卡或支付回饋。"
+        ],
+        "requiresCoupon": false
+      },
+      "availability": "online_stock_unverified",
+      "checked": "2026-12-05T14:29:45Z",
+      "evidence": "live_public_product_page_and_official_campaign",
+      "source": "https://711go.7-11.com.tw/product/271881",
+      "campaignSource": "https://711go.7-11.com.tw/Event/20261201/1212/index.html",
+      "priceDisplay": "899 元（適用本島宅配免運；本品特價截止日未公告）"
+    },
+    {
+      "id": "711go-271883",
+      "productGroup": "thermos-sanrio-straw-bottle-550ml",
+      "comparisonKey": "thermos-sanrio-straw-bottle-550ml",
+      "name": "THERMOS 膳魔師 美樂蒂與酷洛米週年紀念吸管保溫瓶 550 mL",
+      "brand": "膳魔師",
+      "merchant": "7-ELEVEN i預購",
+      "merchantSku": "271883",
+      "channel": "online",
+      "region": "台灣本島適用地址",
+      "store": null,
+      "pack": {
+        "units": 1,
+        "millilitersPerUnit": 550
+      },
+      "price": 799,
+      "currency": "TWD",
+      "merchantReferencePrice": 2200,
+      "shipping": {
+        "mode": "home",
+        "singleOrder": 0,
+        "freeFrom": null,
+        "display": "商品頁配送條款明列免運；以本島常溫宅配及結帳可用地址為準。商品頁另列店取，門市依結帳顯示。",
+        "evidence": "item_page_free_shipping_terms"
+      },
+      "singleOrderTotal": 799,
+      "promotion": {
+        "type": "direct_sale",
+        "start": null,
+        "end": null,
+        "conditions": [
+          "原始商品頁售價與雙十二檔期頁的標示特價一致；商品頁未明列個別價格截止日，不以活動檔期推定。",
+          "活動限 uniopen 會員；不計點數、聯名卡或支付回饋。"
+        ],
+        "requiresCoupon": false
+      },
+      "availability": "online_stock_unverified",
+      "checked": "2026-12-05T14:29:45Z",
+      "evidence": "live_public_product_page_and_official_campaign",
+      "source": "https://711go.7-11.com.tw/product/271883",
+      "campaignSource": "https://711go.7-11.com.tw/Event/20261201/1212/index.html",
+      "priceDisplay": "799 元（適用本島宅配免運；本品特價截止日未公告）"
+    },
+    {
+      "id": "711go-284179",
+      "productGroup": "locklock-pp-870ml-18-no-outer-bag",
+      "comparisonKey": "locklock-pp-870ml-18-no-outer-bag",
+      "name": "樂扣樂扣 PP 保鮮盒 870 mL × 18 入（無外袋包裝）",
+      "brand": "樂扣樂扣",
+      "merchant": "7-ELEVEN i預購",
+      "merchantSku": "284179",
+      "channel": "online",
+      "region": "台灣本島適用地址",
+      "store": null,
+      "pack": {
+        "units": 18,
+        "millilitersPerUnit": 870
+      },
+      "price": 990,
+      "currency": "TWD",
+      "merchantReferencePrice": 3222,
+      "pricePerUnit": 55,
+      "shipping": {
+        "mode": "home",
+        "singleOrder": 0,
+        "freeFrom": null,
+        "display": "商品頁配送條款明列免運；以本島常溫宅配及結帳可用地址為準。",
+        "evidence": "item_page_free_shipping_terms"
+      },
+      "singleOrderTotal": 990,
+      "promotion": {
+        "type": "direct_sale",
+        "start": null,
+        "end": null,
+        "conditions": [
+          "原始商品頁售價與雙十二檔期頁的標示特價一致；商品頁未明列個別價格截止日，不以活動檔期推定。",
+          "活動限 uniopen 會員；不計點數、聯名卡或支付回饋。"
+        ],
+        "requiresCoupon": false
+      },
+      "availability": "online_stock_unverified",
+      "checked": "2026-12-05T14:29:45Z",
+      "evidence": "live_public_product_page_and_official_campaign",
+      "source": "https://711go.7-11.com.tw/product/284179",
+      "campaignSource": "https://711go.7-11.com.tw/Event/20261201/1212/index.html",
+      "priceDisplay": "990 元（適用本島宅配免運；本品特價截止日未公告）"
+    },
+    {
+      "id": "711go-264692",
+      "productGroup": "ariel-4d-dark-blue-28x3-parallel",
+      "comparisonKey": "ariel-4d-dark-blue-28x3-parallel",
+      "name": "ARIEL 清新除臭 4D 洗衣球補充包深藍 28 顆 × 3 包（平行輸入）",
+      "brand": "ARIEL",
+      "merchant": "7-ELEVEN i預購",
+      "merchantSku": "264692",
+      "channel": "online",
+      "region": "台灣本島適用地址",
+      "store": null,
+      "pack": {
+        "packs": 3,
+        "unitsPerPack": 28
+      },
+      "price": 885,
+      "currency": "TWD",
+      "merchantReferencePrice": 1680,
+      "pricePerPack": 295,
+      "pricePerUnit": 10.54,
+      "shipping": {
+        "mode": "home",
+        "singleOrder": 0,
+        "freeFrom": null,
+        "display": "商品頁配送條款明列免運；以本島常溫宅配及結帳可用地址為準。",
+        "evidence": "item_page_free_shipping_terms"
+      },
+      "singleOrderTotal": 885,
+      "promotion": {
+        "type": "direct_sale",
+        "start": null,
+        "end": null,
+        "conditions": [
+          "原始商品頁售價與雙十二檔期頁的標示特價一致；商品頁未明列個別價格截止日，不以活動檔期推定。",
+          "活動限 uniopen 會員；不計點數、聯名卡或支付回饋。",
+          "劃線參考價採商品頁 1,680 元；檔期頁另列 1,770 元，非歷史售價。"
+        ],
+        "requiresCoupon": false
+      },
+      "availability": "online_stock_unverified",
+      "checked": "2026-12-05T14:29:45Z",
+      "evidence": "live_public_product_page_and_official_campaign",
+      "source": "https://711go.7-11.com.tw/product/264692",
+      "campaignSource": "https://711go.7-11.com.tw/Event/20261201/1212/index.html",
+      "priceDisplay": "885 元（適用本島宅配免運；本品特價截止日未公告）"
     }
   ],
   "campaigns": [
@@ -5104,6 +5280,28 @@
       "source": "https://www.mcdonalds.com/tw/zh-tw/full-menu.html",
       "evidence": "issuer_published",
       "checked": "2026-12-05T19:27:40+08:00"
+    },
+    {
+      "id": "muji-passport-store-90-20261127",
+      "category": "local_deals",
+      "name": "無印良品週間：門市會員結帳 9 折",
+      "merchant": "MUJI 無印良品",
+      "channel": "in_store",
+      "region": "高雄市、屏東市適用門市",
+      "store": null,
+      "start": "2026-11-27",
+      "end": "2026-12-07",
+      "timezone": "Asia/Taipei",
+      "amount": null,
+      "currency": "TWD",
+      "discountRate": 0.9,
+      "conditions": [
+        "結帳出示 MUJI passport APP 會員資格，直接打 9 折，非點數或支付回饋。",
+        "本筆只列實體零售門市；實際適用品項及門市細節依門市公告，不推算單品價或確認庫存。"
+      ],
+      "source": "https://www.muji.tw/muji-journal/news/news/261124.html",
+      "evidence": "issuer_published",
+      "checked": "2026-12-05T14:29:45Z"
     }
   ],
   "recheck": [
@@ -5141,29 +5339,30 @@
     }
   ],
   "coverage": {
-    "online": "全聯全電商、PChome、寶雅、康是美皆有原始商品頁報價；屈臣氏直讀 403，未進比價。 新增好市多 4 筆原始商品頁含運售價；無確定活動價未標特價。 誠品線上新增同 ISBN 一筆原始頁報價並驗證門市自取條款；另收四個獨立週末。 誠品、博客來已核對一組日檢用書的相同 ISBN 與個別取貨條款。 好市多三筆新增品項另存原始頁含運報價，未把活動標籤當成折後價。",
-    "local": "全聯生活誌 Vol.299 已補入紙品、米油與清潔；保留大全聯、康是美、寶雅選品。各門市庫存未逐店查。 IKEA 官方會員檔期只列品類直接折扣，不推算單品價格。",
+    "online": "全聯全電商、PChome、寶雅、康是美皆有原始商品頁報價；屈臣氏直讀 403，未進比價。 新增好市多 4 筆原始商品頁含運售價；無確定活動價未標特價。 誠品線上新增同 ISBN 一筆原始頁報價並驗證門市自取條款；另收四個獨立週末。 誠品、博客來已核對一組日檢用書的相同 ISBN 與個別取貨條款。 好市多三筆新增品項另存原始頁含運報價，未把活動標籤當成折後價。 7-ELEVEN i預購核對四筆直接售價及商品頁免運條款，不計回饋。",
+    "local": "全聯生活誌 Vol.299 已補入紙品、米油與清潔；保留大全聯、康是美、寶雅選品。各門市庫存未逐店查。 IKEA 官方會員檔期只列品類直接折扣，不推算單品價格。 無印良品週間限符合會員資格的門市交易。",
     "department_store": "屏東太平洋原紀錄不刷新；高雄大遠百 GU 五款公告價及宜得利指定折扣；贈品及未核實單品不計比價。 義大世界已核對週年慶型錄第45、46頁選品，非掃完整份。 漢神百貨成功店已查單品及套組公開選品，不是全櫃庫存或全份型錄。",
     "food": "麥當勞及摩斯漢堡各有官方優惠；摩斯免外送費須符合非早餐與門市外送範圍。 麥當勞另加入現烤法點與咖啡搭配的菜單直接折扣。",
     "overseas": "新增大丸心齋橋官網可核實的公開旅客折扣；未把未公布的期限當長期或免稅折抵。",
     "kaohsiung_government_events": "供獨立活動資料庫一項去重驗收"
   },
   "lastScan": {
-    "runId": "2026-12-05T11:26:13Z",
-    "checked": "2026-12-05T19:27:40+08:00",
-    "onlineVerifiedNew": 0,
+    "runId": "2026-12-05T14:26:13Z",
+    "checked": "2026-12-05T14:29:45Z",
+    "onlineVerifiedNew": 4,
     "campaignsVerifiedNew": 1,
     "campaignsRemovedAfterRetention": 0,
     "newSources": [
-      "台灣麥當勞官方全產品菜單及超值全餐條款"
+      "7-ELEVEN i預購雙十二官方商品頁與辦法",
+      "台灣無印良品官方新聞稿"
     ],
     "tracked": [
-      "康是美實體短檔公告仍列至 12/6",
-      "麥當勞法點搭咖啡現折 18 或 16 元，分品項記載，未公布截止日"
+      "康是美門市公告至 12/6",
+      "誠品紙本及電子書週末檔期至 12/6；後三週不連續"
     ],
     "notPublished": [
-      "IKEA 高雄餐廳搜尋線索未讀到現行價格或辦法",
-      "麥當勞街口幣與 APP 抽獎排除，既有霸牛堡活動不重列",
+      "屏東太平洋官網無可讀內容，未刷新",
+      "美廉社及夢時代壽司郎本輪無可核實原始條款",
       "未逐家逐店掃遍"
     ],
     "target": "候選分支，非正式站"
