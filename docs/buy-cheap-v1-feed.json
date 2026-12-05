@@ -2609,6 +2609,61 @@
       "evidence": "live_public_product_page",
       "source": "https://www.books.com.tw/products/0011039851?loc=P_E261102000000186_title_010",
       "priceDisplay": "355 元；依一般 7-ELEVEN 取貨試算 355 元（庫存及配送資格未於結帳確認）"
+    },
+    {
+      "id": "eslite-2683056251008",
+      "productGroup": "book-9786264199926",
+      "comparisonKey": "isbn-9786264199926-paperback",
+      "name": "日花閃爍：台語的美麗詞彙與一百首詩",
+      "brand": null,
+      "merchant": "誠品線上",
+      "merchantSku": "2683056251008",
+      "isbn": "9786264199926",
+      "channel": "online",
+      "region": "台灣",
+      "store": null,
+      "pack": {
+        "packs": 1,
+        "format": "平裝"
+      },
+      "price": 355,
+      "currency": "TWD",
+      "merchantReferencePrice": 450,
+      "shipping": {
+        "mode": "merchant_store_pickup",
+        "singleOrder": 0,
+        "freeFrom": 199,
+        "display": "臺灣誠品門市取貨，折後滿 199 元免運，未滿收 35 元訂單處理費；適用門市以結帳為準。官方公告至 2026/12/31。",
+        "source": "https://meet.eslite.com/tw/tc/news/202401040001",
+        "evidence": "official_standard_rates",
+        "otherModes": [
+          {
+            "mode": "home",
+            "singleOrder": null,
+            "freeFrom": null
+          },
+          {
+            "mode": "convenience_store",
+            "singleOrder": null,
+            "freeFrom": null
+          }
+        ]
+      },
+      "singleOrderTotal": 355,
+      "promotion": {
+        "type": "direct_sale",
+        "start": null,
+        "end": null,
+        "conditions": [
+          "一般平裝原始商品頁標示 79 折；未公布截止日。不計購書金、折價券、點數或付款回饋。"
+        ],
+        "requiresCoupon": false
+      },
+      "availability": "online_stock_unverified",
+      "checked": "2026-12-05T10:23:27+08:00",
+      "evidence": "live_public_product_page",
+      "source": "https://www.eslite.com/product/10012010632683056251008",
+      "priceDisplay": "355 元；折後滿 199 元可選誠品門市取貨免運，適用據點與庫存未於結帳確認。"
     }
   ],
   "campaigns": [
@@ -4699,6 +4754,98 @@
         "以各店與官網實際標示為準；未核實高雄門市各款現貨、網購單品價格或運費，不列含運比價。",
         "只限指定沙發、餐桌椅及暖被／特暖被；並非每件都 85 折。"
       ]
+    },
+    {
+      "id": "eslite-books-weekend-20261205",
+      "category": "online_deals",
+      "name": "誠品線上週末：適用紙本 79 折起、電子書 88 折起",
+      "merchant": "誠品線上",
+      "channel": "online",
+      "region": "臺灣",
+      "store": null,
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "timezone": "Asia/Taipei",
+      "amount": null,
+      "quantity": null,
+      "currency": "TWD",
+      "conditions": [
+        "本筆僅適用所列週末，折扣為起始幅度，不保證所有書種皆適用。",
+        "日文書、語言／考用書、電腦書、字辭典、工具書、漫畫、雜誌、食品及特價品按既有價格，不再折；廠商直送等部分品項排除。",
+        "以購物車可用價格為準；不含購書金、點數或未驗證的運費。"
+      ],
+      "source": "https://meet.eslite.com/tw/tc/news/202611130005",
+      "evidence": "issuer_published",
+      "checked": "2026-12-05T10:23:27+08:00"
+    },
+    {
+      "id": "eslite-books-weekend-20261212",
+      "category": "online_deals",
+      "name": "誠品線上週末：適用紙本 79 折起、電子書 88 折起",
+      "merchant": "誠品線上",
+      "channel": "online",
+      "region": "臺灣",
+      "store": null,
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "timezone": "Asia/Taipei",
+      "amount": null,
+      "quantity": null,
+      "currency": "TWD",
+      "conditions": [
+        "本筆僅適用所列週末，折扣為起始幅度，不保證所有書種皆適用。",
+        "日文書、語言／考用書、電腦書、字辭典、工具書、漫畫、雜誌、食品及特價品按既有價格，不再折；廠商直送等部分品項排除。",
+        "以購物車可用價格為準；不含購書金、點數或未驗證的運費。"
+      ],
+      "source": "https://meet.eslite.com/tw/tc/news/202611130005",
+      "evidence": "issuer_published",
+      "checked": "2026-12-05T10:23:27+08:00"
+    },
+    {
+      "id": "eslite-books-weekend-20261219",
+      "category": "online_deals",
+      "name": "誠品線上週末：適用紙本 79 折起、電子書 88 折起",
+      "merchant": "誠品線上",
+      "channel": "online",
+      "region": "臺灣",
+      "store": null,
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "timezone": "Asia/Taipei",
+      "amount": null,
+      "quantity": null,
+      "currency": "TWD",
+      "conditions": [
+        "本筆僅適用所列週末，折扣為起始幅度，不保證所有書種皆適用。",
+        "日文書、語言／考用書、電腦書、字辭典、工具書、漫畫、雜誌、食品及特價品按既有價格，不再折；廠商直送等部分品項排除。",
+        "以購物車可用價格為準；不含購書金、點數或未驗證的運費。"
+      ],
+      "source": "https://meet.eslite.com/tw/tc/news/202611130005",
+      "evidence": "issuer_published",
+      "checked": "2026-12-05T10:23:27+08:00"
+    },
+    {
+      "id": "eslite-books-weekend-20261226",
+      "category": "online_deals",
+      "name": "誠品線上週末：適用紙本 79 折起、電子書 88 折起",
+      "merchant": "誠品線上",
+      "channel": "online",
+      "region": "臺灣",
+      "store": null,
+      "start": "2026-12-26",
+      "end": "2026-12-27",
+      "timezone": "Asia/Taipei",
+      "amount": null,
+      "quantity": null,
+      "currency": "TWD",
+      "conditions": [
+        "本筆僅適用所列週末，折扣為起始幅度，不保證所有書種皆適用。",
+        "日文書、語言／考用書、電腦書、字辭典、工具書、漫畫、雜誌、食品及特價品按既有價格，不再折；廠商直送等部分品項排除。",
+        "以購物車可用價格為準；不含購書金、點數或未驗證的運費。"
+      ],
+      "source": "https://meet.eslite.com/tw/tc/news/202611130005",
+      "evidence": "issuer_published",
+      "checked": "2026-12-05T10:23:27+08:00"
     }
   ],
   "recheck": [
@@ -4736,7 +4883,7 @@
     }
   ],
   "coverage": {
-    "online": "全聯全電商、PChome、寶雅、康是美皆有原始商品頁報價；屈臣氏直讀 403，未進比價。 新增好市多 4 筆原始商品頁含運售價；無確定活動價未標特價。",
+    "online": "全聯全電商、PChome、寶雅、康是美皆有原始商品頁報價；屈臣氏直讀 403，未進比價。 新增好市多 4 筆原始商品頁含運售價；無確定活動價未標特價。 誠品線上新增同 ISBN 一筆原始頁報價並驗證門市自取條款；另收四個獨立週末。",
     "local": "全聯生活誌 Vol.299 已補入紙品、米油與清潔；保留大全聯、康是美、寶雅選品。各門市庫存未逐店查。 IKEA 官方會員檔期只列品類直接折扣，不推算單品價格。",
     "department_store": "屏東太平洋原紀錄不刷新；高雄大遠百 GU 五款公告價及宜得利指定折扣；贈品及未核實單品不計比價。 義大世界已核對週年慶型錄第45、46頁選品，非掃完整份。 漢神百貨成功店已查單品及套組公開選品，不是全櫃庫存或全份型錄。",
     "food": "麥當勞及摩斯漢堡各有官方優惠；摩斯免外送費須符合非早餐與門市外送範圍。",
@@ -4744,22 +4891,23 @@
     "kaohsiung_government_events": "供獨立活動資料庫一項去重驗收"
   },
   "lastScan": {
-    "runId": "2026-12-04T23:26:13Z",
-    "checked": "2026-12-05T07:23:00+08:00",
-    "onlineVerifiedNew": 0,
-    "campaignsVerifiedNew": 2,
+    "runId": "2026-12-05T02:26:13Z",
+    "checked": "2026-12-05T10:23:27+08:00",
+    "onlineVerifiedNew": 1,
+    "campaignsVerifiedNew": 4,
     "campaignsRemovedAfterRetention": 0,
     "newSources": [
-      "IKEA 臺灣宜家卡官方選品活動"
+      "誠品線上《日花閃爍》平裝商品頁、誠品門市自取條款及 12 月購書公告"
     ],
     "tracked": [
-      "康是美 12/4–12/6 官方公告仍可讀，限實體且售完為止；既有價格不變",
-      "IKEA 12/1–12/30：填充玩具會員價 85 折，指定家具及暖被 85 折起"
+      "康是美門市短檔到 12/6，仍有官方公告，庫存未核實",
+      "誠品線上與現有博客來同 ISBN 一般平裝同為 355 元；誠品只有合資格誠品門市取貨免運已核實",
+      "誠品紙本及電子書週末直接活動分四段，不連成整月"
     ],
     "notPublished": [
-      "屏東太平洋官網無可讀內容；不刷新或刪舊資料",
-      "IKEA 未核實單品現價及高雄庫存；銀行回饋、購物金、折價券不納入",
-      "高雄大遠百銀行回饋與電子券排除；本輪未掃遍各店"
+      "誠品超取與宅配標準費用未在本輪核實，不列含運最低；購書金、點數不列",
+      "屏東太平洋仍無可讀條款，既有資料不刷新",
+      "本輪未逐商家或逐店查遍"
     ],
     "target": "候選分支，非正式站"
   }
