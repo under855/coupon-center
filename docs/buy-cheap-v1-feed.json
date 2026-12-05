@@ -5302,6 +5302,251 @@
       "source": "https://www.muji.tw/muji-journal/news/news/261124.html",
       "evidence": "issuer_published",
       "checked": "2026-12-05T14:29:45Z"
+    },
+    {
+      "id": "family-tangyuan-second75-20261125",
+      "category": "food",
+      "name": "指定桂冠湯圓：同價第 2 件 75 折，異價兩件 87 折",
+      "merchant": "全家便利商店",
+      "channel": "in_store",
+      "region": "高雄市、屏東市適用門市",
+      "store": null,
+      "availability": "branch_stock_unverified",
+      "start": "2026-11-25",
+      "end": "2027-01-05",
+      "timezone": "Asia/Taipei",
+      "amount": null,
+      "currency": "TWD",
+      "conditions": [
+        "限型錄指定桂冠湯圓組合，任選兩件；兩件同價按第二件 75 折，異價兩件按 87 折。",
+        "實際品項及供貨依門市，不推算單件促銷價。"
+      ],
+      "source": "https://nevent.family.com.tw/tangyuan/",
+      "evidence": "official_dm_visual",
+      "checked": "2026-12-05T17:23:21.093Z"
+    },
+    {
+      "id": "family-nightsnack-cola-10-20261125",
+      "category": "food",
+      "name": "指定袋裝冷藏／冷凍食品配可口可樂 330 mL 省 10 元",
+      "merchant": "全家便利商店",
+      "channel": "in_store",
+      "region": "高雄市、屏東市適用門市",
+      "store": null,
+      "availability": "branch_stock_unverified",
+      "start": "2026-11-25",
+      "end": "2027-01-05",
+      "timezone": "Asia/Taipei",
+      "amount": null,
+      "currency": "TWD",
+      "conditions": [
+        "任選一件官方列出的袋裝冷藏或冷凍食品，加一罐同活動指定 330 mL 可口可樂；每組現折 10 元，不是組合總價。",
+        "實際品項及供貨依門市，不推算單件促銷價。"
+      ],
+      "source": "https://nevent.family.com.tw/nightsnack/",
+      "evidence": "official_dm_visual",
+      "checked": "2026-12-05T17:23:21.093Z"
+    },
+    {
+      "id": "eslite-esky-gifts-kukka-20261203",
+      "category": "department_store",
+      "name": "Kukka 砂糖蠟燭：單件 85 折、兩件 8 折",
+      "merchant": "誠品生活",
+      "channel": "in_store",
+      "region": "高雄市鼓山區",
+      "store": "誠品生活義享店｜義享時尚廣場 4 樓中庭",
+      "availability": "branch_stock_unverified",
+      "start": "2026-12-03",
+      "end": "2026-12-27",
+      "timezone": "Asia/Taipei",
+      "amount": null,
+      "currency": "TWD",
+      "conditions": [
+        "限義享店禮物市集展場；效期為官方市集期間，實際活動與庫存依現場。",
+        "單件 85 折；買兩件 8 折，不把雙件折扣當成單買折扣。"
+      ],
+      "source": "https://meet.eslite.com/tw/tc/news/202611080001",
+      "evidence": "issuer_published",
+      "checked": "2026-12-05T17:23:21.093Z"
+    },
+    {
+      "id": "eslite-esky-gifts-beton-20261203",
+      "category": "department_store",
+      "name": "BÉTON CIRÉ 水兵帽 85 折",
+      "merchant": "誠品生活",
+      "channel": "in_store",
+      "region": "高雄市鼓山區",
+      "store": "誠品生活義享店｜義享時尚廣場 4 樓中庭",
+      "availability": "branch_stock_unverified",
+      "start": "2026-12-03",
+      "end": "2026-12-27",
+      "timezone": "Asia/Taipei",
+      "amount": null,
+      "currency": "TWD",
+      "conditions": [
+        "限義享店禮物市集展場；效期為官方市集期間，實際活動與庫存依現場。",
+        "公告標明中南部僅義享店販售。"
+      ],
+      "source": "https://meet.eslite.com/tw/tc/news/202611080001",
+      "evidence": "issuer_published",
+      "checked": "2026-12-05T17:23:21.093Z"
+    },
+    {
+      "id": "eslite-esky-gifts-top-bright-20261203",
+      "category": "department_store",
+      "name": "TOP BRIGHT 兒童智慧鋼琴（黑色）",
+      "merchant": "誠品生活",
+      "channel": "in_store",
+      "region": "高雄市鼓山區",
+      "store": "誠品生活義享店｜義享時尚廣場 4 樓中庭",
+      "availability": "branch_stock_unverified",
+      "start": "2026-12-03",
+      "end": "2026-12-27",
+      "timezone": "Asia/Taipei",
+      "amount": 1880,
+      "currency": "TWD",
+      "quantity": 1,
+      "merchantReferencePricePerUnit": 2380,
+      "conditions": [
+        "限義享店禮物市集展場；效期為官方市集期間，實際活動與庫存依現場。"
+      ],
+      "source": "https://meet.eslite.com/tw/tc/news/202611080001",
+      "evidence": "issuer_published",
+      "checked": "2026-12-05T17:23:21.093Z"
+    },
+    {
+      "id": "eslite-esky-gifts-greenon-20261203",
+      "category": "department_store",
+      "name": "GREENON 烏克麗麗",
+      "merchant": "誠品生活",
+      "channel": "in_store",
+      "region": "高雄市鼓山區",
+      "store": "誠品生活義享店｜義享時尚廣場 4 樓中庭",
+      "availability": "branch_stock_unverified",
+      "start": "2026-12-03",
+      "end": "2026-12-27",
+      "timezone": "Asia/Taipei",
+      "amount": 399,
+      "currency": "TWD",
+      "quantity": 1,
+      "conditions": [
+        "限義享店禮物市集展場；效期為官方市集期間，實際活動與庫存依現場。"
+      ],
+      "source": "https://meet.eslite.com/tw/tc/news/202611080001",
+      "evidence": "issuer_published",
+      "checked": "2026-12-05T17:23:21.093Z"
+    },
+    {
+      "id": "eslite-esky-gifts-goodyear-20261203",
+      "category": "department_store",
+      "name": "固特異聯名賽車模擬與引擎維修遊戲組",
+      "merchant": "誠品生活",
+      "channel": "in_store",
+      "region": "高雄市鼓山區",
+      "store": "誠品生活義享店｜義享時尚廣場 4 樓中庭",
+      "availability": "branch_stock_unverified",
+      "start": "2026-12-03",
+      "end": "2026-12-27",
+      "timezone": "Asia/Taipei",
+      "amount": 2108,
+      "currency": "TWD",
+      "quantity": 1,
+      "merchantReferencePricePerUnit": 2480,
+      "conditions": [
+        "限義享店禮物市集展場；效期為官方市集期間，實際活動與庫存依現場。"
+      ],
+      "source": "https://meet.eslite.com/tw/tc/news/202611080001",
+      "evidence": "issuer_published",
+      "checked": "2026-12-05T17:23:21.093Z"
+    },
+    {
+      "id": "eslite-esky-gifts-cat-blind-20261203",
+      "category": "department_store",
+      "name": "貓的抱抱娃娃版 2 變裝派對盲盒",
+      "merchant": "誠品生活",
+      "channel": "in_store",
+      "region": "高雄市鼓山區",
+      "store": "誠品生活義享店｜義享時尚廣場 4 樓中庭",
+      "availability": "branch_stock_unverified",
+      "start": "2026-12-03",
+      "end": "2026-12-27",
+      "timezone": "Asia/Taipei",
+      "amount": 350,
+      "currency": "TWD",
+      "quantity": 1,
+      "conditions": [
+        "限義享店禮物市集展場；效期為官方市集期間，實際活動與庫存依現場。",
+        "單抽隨機，不能指定款式。"
+      ],
+      "source": "https://meet.eslite.com/tw/tc/news/202611080001",
+      "evidence": "issuer_published",
+      "checked": "2026-12-05T17:23:21.093Z"
+    },
+    {
+      "id": "eslite-esky-gifts-byzoom-ball-20261203",
+      "category": "department_store",
+      "name": "BYZOOM FITNESS 七龍珠 Z 七星龍珠天然橡膠按摩球",
+      "merchant": "誠品生活",
+      "channel": "in_store",
+      "region": "高雄市鼓山區",
+      "store": "誠品生活義享店｜義享時尚廣場 4 樓中庭",
+      "availability": "branch_stock_unverified",
+      "start": "2026-12-03",
+      "end": "2026-12-27",
+      "timezone": "Asia/Taipei",
+      "amount": 390,
+      "currency": "TWD",
+      "quantity": 1,
+      "conditions": [
+        "限義享店禮物市集展場；效期為官方市集期間，實際活動與庫存依現場。"
+      ],
+      "source": "https://meet.eslite.com/tw/tc/news/202611080001",
+      "evidence": "issuer_published",
+      "checked": "2026-12-05T17:23:21.093Z"
+    },
+    {
+      "id": "eslite-esky-gifts-byzoom-dumbbell-20261203",
+      "category": "department_store",
+      "name": "BYZOOM FITNESS 七龍珠 Z 10 公斤五段可調啞鈴（魔人普烏款）",
+      "merchant": "誠品生活",
+      "channel": "in_store",
+      "region": "高雄市鼓山區",
+      "store": "誠品生活義享店｜義享時尚廣場 4 樓中庭",
+      "availability": "branch_stock_unverified",
+      "start": "2026-12-03",
+      "end": "2026-12-27",
+      "timezone": "Asia/Taipei",
+      "amount": 3980,
+      "currency": "TWD",
+      "quantity": 1,
+      "conditions": [
+        "限義享店禮物市集展場；效期為官方市集期間，實際活動與庫存依現場。"
+      ],
+      "source": "https://meet.eslite.com/tw/tc/news/202611080001",
+      "evidence": "issuer_published",
+      "checked": "2026-12-05T17:23:21.093Z"
+    },
+    {
+      "id": "eslite-esky-gifts-speed-cups-20261203",
+      "category": "department_store",
+      "name": "新天鵝堡桌遊《快手疊杯》",
+      "merchant": "誠品生活",
+      "channel": "in_store",
+      "region": "高雄市鼓山區",
+      "store": "誠品生活義享店｜義享時尚廣場 4 樓中庭",
+      "availability": "branch_stock_unverified",
+      "start": "2026-12-03",
+      "end": "2026-12-27",
+      "timezone": "Asia/Taipei",
+      "amount": 890,
+      "currency": "TWD",
+      "quantity": 1,
+      "conditions": [
+        "限義享店禮物市集展場；效期為官方市集期間，實際活動與庫存依現場。"
+      ],
+      "source": "https://meet.eslite.com/tw/tc/news/202611080001",
+      "evidence": "issuer_published",
+      "checked": "2026-12-05T17:23:21.093Z"
     }
   ],
   "recheck": [
@@ -5341,28 +5586,27 @@
   "coverage": {
     "online": "全聯全電商、PChome、寶雅、康是美皆有原始商品頁報價；屈臣氏直讀 403，未進比價。 新增好市多 4 筆原始商品頁含運售價；無確定活動價未標特價。 誠品線上新增同 ISBN 一筆原始頁報價並驗證門市自取條款；另收四個獨立週末。 誠品、博客來已核對一組日檢用書的相同 ISBN 與個別取貨條款。 好市多三筆新增品項另存原始頁含運報價，未把活動標籤當成折後價。 7-ELEVEN i預購核對四筆直接售價及商品頁免運條款，不計回饋。",
     "local": "全聯生活誌 Vol.299 已補入紙品、米油與清潔；保留大全聯、康是美、寶雅選品。各門市庫存未逐店查。 IKEA 官方會員檔期只列品類直接折扣，不推算單品價格。 無印良品週間限符合會員資格的門市交易。",
-    "department_store": "屏東太平洋原紀錄不刷新；高雄大遠百 GU 五款公告價及宜得利指定折扣；贈品及未核實單品不計比價。 義大世界已核對週年慶型錄第45、46頁選品，非掃完整份。 漢神百貨成功店已查單品及套組公開選品，不是全櫃庫存或全份型錄。",
-    "food": "麥當勞及摩斯漢堡各有官方優惠；摩斯免外送費須符合非早餐與門市外送範圍。 麥當勞另加入現烤法點與咖啡搭配的菜單直接折扣。",
+    "department_store": "屏東太平洋原紀錄不刷新；高雄大遠百 GU 五款公告價及宜得利指定折扣；贈品及未核實單品不計比價。 義大世界已核對週年慶型錄第45、46頁選品，非掃完整份。 漢神百貨成功店已查單品及套組公開選品，不是全櫃庫存或全份型錄。 高雄義享誠品禮物市集已查官方列出的九項，僅限該展場。",
+    "food": "麥當勞及摩斯漢堡各有官方優惠；摩斯免外送費須符合非早餐與門市外送範圍。 麥當勞另加入現烤法點與咖啡搭配的菜單直接折扣。 全家另核兩份官方活動圖，保留件數、口味與搭配門檻。",
     "overseas": "新增大丸心齋橋官網可核實的公開旅客折扣；未把未公布的期限當長期或免稅折抵。",
     "kaohsiung_government_events": "供獨立活動資料庫一項去重驗收"
   },
   "lastScan": {
-    "runId": "2026-12-05T14:26:13Z",
-    "checked": "2026-12-05T14:29:45Z",
-    "onlineVerifiedNew": 4,
-    "campaignsVerifiedNew": 1,
+    "runId": "2026-12-05T17:26:13Z",
+    "checked": "2026-12-05T17:23:21.093Z",
+    "onlineVerifiedNew": 0,
+    "campaignsVerifiedNew": 11,
     "campaignsRemovedAfterRetention": 0,
     "newSources": [
-      "7-ELEVEN i預購雙十二官方商品頁與辦法",
-      "台灣無印良品官方新聞稿"
+      "誠品官方高雄義享禮物市集公告",
+      "全家便利商店官方湯圓、深夜食堂活動圖"
     ],
     "tracked": [
-      "康是美門市公告至 12/6",
-      "誠品紙本及電子書週末檔期至 12/6；後三週不連續"
+      "康是美及誠品首週檔期至臺灣時間 12/6 結束，無紅燈保留期已屆滿的紀錄被移除"
     ],
     "notPublished": [
-      "屏東太平洋官網無可讀內容，未刷新",
-      "美廉社及夢時代壽司郎本輪無可核實原始條款",
+      "草衙折扣片段未核到現行年份",
+      "全家三明治及高雄夢時代壽司郎未核到直接官方條款",
       "未逐家逐店掃遍"
     ],
     "target": "候選分支，非正式站"
