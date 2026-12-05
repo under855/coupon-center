@@ -2770,6 +2770,135 @@
       "evidence": "live_public_product_page",
       "source": "https://www.books.com.tw/products/0010993237?loc=P_0004_046",
       "priceDisplay": "394 元；選合資格臺灣本島 7-ELEVEN取貨免運試算，庫存及可配送據點以結帳為準。"
+    },
+    {
+      "id": "costco-156092",
+      "productGroup": "electrolux-etd29pkb",
+      "comparisonKey": "electrolux-etd29pkb",
+      "name": "伊萊克斯 ETD29PKB 桌上型單口感應爐",
+      "brand": "伊萊克斯",
+      "merchant": "Costco 好市多線上購物",
+      "merchantSku": "156092",
+      "policyId": "costco",
+      "channel": "online",
+      "region": "台灣，按商品與配送地址",
+      "store": null,
+      "pack": {
+        "packs": 1
+      },
+      "price": 1759,
+      "currency": "TWD",
+      "merchantReferencePrice": null,
+      "shipping": {
+        "mode": "home",
+        "singleOrder": 0,
+        "freeFrom": null,
+        "display": "商品頁明列含運；實際配送依地址和條款。",
+        "evidence": "item_page_includes_delivery"
+      },
+      "singleOrderTotal": 1759,
+      "promotion": {
+        "type": "price_only",
+        "start": null,
+        "end": null,
+        "conditions": [
+          "須好市多會員，原始頁可見價格明標原價；活動標籤及其他每包數字不作折後價。",
+          "商品頁列 2026/11/30–12/6 每帳號每 7 天限購 2 組；這是限購期間，不是價格效期。"
+        ],
+        "requiresCoupon": false
+      },
+      "availability": "online_stock_unverified",
+      "checked": "2026-12-05T16:28:54+08:00",
+      "evidence": "live_public_product_page",
+      "source": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Cookers-Oven-Microwaves-Food-Waste-Machine/Electrolux-Tabletop-induction-hob-ETD29PKB/p/156092",
+      "priceDisplay": "1,759 元（原始商品頁可見含運報價，非已核實折後價）"
+    },
+    {
+      "id": "costco-136724",
+      "productGroup": "vilson-organic-black-sesame-cracker-30x20",
+      "comparisonKey": "vilson-organic-black-sesame-cracker-30x20",
+      "name": "米森有機黑芝麻餅 30 公克 × 20 包",
+      "brand": "米森",
+      "merchant": "Costco 好市多線上購物",
+      "merchantSku": "136724",
+      "policyId": "costco",
+      "channel": "online",
+      "region": "台灣，按商品與配送地址",
+      "store": null,
+      "pack": {
+        "packs": 20,
+        "gramsPerPack": 30
+      },
+      "price": 449,
+      "currency": "TWD",
+      "merchantReferencePrice": null,
+      "pricePerPack": 22.45,
+      "shipping": {
+        "mode": "home",
+        "singleOrder": 0,
+        "freeFrom": null,
+        "display": "商品頁明列含運；實際配送依地址和條款。",
+        "evidence": "item_page_includes_delivery"
+      },
+      "singleOrderTotal": 449,
+      "promotion": {
+        "type": "price_only",
+        "start": null,
+        "end": null,
+        "conditions": [
+          "須好市多會員，原始頁可見價格明標原價；活動標籤及其他每包數字不作折後價。"
+        ],
+        "requiresCoupon": false
+      },
+      "availability": "online_stock_unverified",
+      "checked": "2026-12-05T16:28:54+08:00",
+      "evidence": "live_public_product_page",
+      "source": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Vilson-Organic-Black-Sesame-Cracker-30-g-X-20-Pack/p/136724",
+      "priceDisplay": "449 元（原始商品頁可見含運報價，非已核實折後價）"
+    },
+    {
+      "id": "costco-37742",
+      "productGroup": "one-fresh-cup-brazil-cerrado-11x50",
+      "comparisonKey": "one-fresh-cup-brazil-cerrado-11x50",
+      "name": "鮮一杯巴西喜拉朵濾掛咖啡 11 公克 × 50 包",
+      "brand": "鮮一杯",
+      "merchant": "Costco 好市多線上購物",
+      "merchantSku": "37742",
+      "policyId": "costco",
+      "channel": "online",
+      "region": "台灣，按商品與配送地址",
+      "store": null,
+      "pack": {
+        "packs": 50,
+        "gramsPerPack": 11
+      },
+      "price": 615,
+      "currency": "TWD",
+      "merchantReferencePrice": null,
+      "pricePerPack": 12.3,
+      "shipping": {
+        "mode": "home",
+        "singleOrder": 0,
+        "freeFrom": null,
+        "display": "商品頁明列含運；實際配送依地址和條款。",
+        "evidence": "item_page_includes_delivery"
+      },
+      "singleOrderTotal": 615,
+      "promotion": {
+        "type": "price_only",
+        "start": null,
+        "end": null,
+        "conditions": [
+          "須好市多會員，原始頁可見價格明標原價；活動標籤及其他每包數字不作折後價。",
+          "商品頁列 2026/11/30–12/6 每帳號每 7 天限購 10 組；這是限購期間，不是價格效期。"
+        ],
+        "requiresCoupon": false
+      },
+      "availability": "online_stock_unverified",
+      "checked": "2026-12-05T16:28:54+08:00",
+      "evidence": "live_public_product_page",
+      "source": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/One-Fresh-Cup-Brazil-Cerrado-Drip-Coffee-11-g-X-50-Count/p/37742",
+      "priceDisplay": "615 元（原始商品頁可見含運報價，非已核實折後價）"
     }
   ],
   "campaigns": [
@@ -4989,7 +5118,7 @@
     }
   ],
   "coverage": {
-    "online": "全聯全電商、PChome、寶雅、康是美皆有原始商品頁報價；屈臣氏直讀 403，未進比價。 新增好市多 4 筆原始商品頁含運售價；無確定活動價未標特價。 誠品線上新增同 ISBN 一筆原始頁報價並驗證門市自取條款；另收四個獨立週末。 誠品、博客來已核對一組日檢用書的相同 ISBN 與個別取貨條款。",
+    "online": "全聯全電商、PChome、寶雅、康是美皆有原始商品頁報價；屈臣氏直讀 403，未進比價。 新增好市多 4 筆原始商品頁含運售價；無確定活動價未標特價。 誠品線上新增同 ISBN 一筆原始頁報價並驗證門市自取條款；另收四個獨立週末。 誠品、博客來已核對一組日檢用書的相同 ISBN 與個別取貨條款。 好市多三筆新增品項另存原始頁含運報價，未把活動標籤當成折後價。",
     "local": "全聯生活誌 Vol.299 已補入紙品、米油與清潔；保留大全聯、康是美、寶雅選品。各門市庫存未逐店查。 IKEA 官方會員檔期只列品類直接折扣，不推算單品價格。",
     "department_store": "屏東太平洋原紀錄不刷新；高雄大遠百 GU 五款公告價及宜得利指定折扣；贈品及未核實單品不計比價。 義大世界已核對週年慶型錄第45、46頁選品，非掃完整份。 漢神百貨成功店已查單品及套組公開選品，不是全櫃庫存或全份型錄。",
     "food": "麥當勞及摩斯漢堡各有官方優惠；摩斯免外送費須符合非早餐與門市外送範圍。",
@@ -4997,22 +5126,22 @@
     "kaohsiung_government_events": "供獨立活動資料庫一項去重驗收"
   },
   "lastScan": {
-    "runId": "2026-12-05T05:26:13Z",
-    "checked": "2026-12-05T13:23:17+08:00",
-    "onlineVerifiedNew": 2,
+    "runId": "2026-12-05T08:26:13Z",
+    "checked": "2026-12-05T16:28:54+08:00",
+    "onlineVerifiedNew": 3,
     "campaignsVerifiedNew": 0,
     "campaignsRemovedAfterRetention": 0,
     "newSources": [
-      "誠品線上及博客來《合格必備！新日檢 N5～N3 關鍵單字》原始商品頁"
+      "好市多官網感應爐、米森芝麻餅及鮮一杯濾掛咖啡商品頁"
     ],
     "tracked": [
-      "康是美 12/6 截止門市公告仍可讀；未驗庫存",
-      "同一 ISBN 一般平裝兩家皆 394 元，免運須選各店對應的取貨方式；誠品效期未公布、博客來 12/31"
+      "康是美 12/6 門市短檔仍見原始公告",
+      "三筆可見含運價：1759、449、615 元；依包裝重算單位價，未確認庫存或活動結帳減額"
     ],
     "notPublished": [
-      "屈臣氏索引與跳轉頁名稱仍不符，翻頁型錄無可讀條款；不刷新",
-      "新光三越左營耶誕 PDF 無法讀取；希伯崙雙書展日期未綁定單品折扣，不填入",
-      "未完整掃遍各通路"
+      "好市多促銷標籤及每包顯示值與可見總價並非一致；沒有把差額當折扣。限購日期不是價格有效期限",
+      "寶雅精選活動未讀到品項條款；台灣 Pay 回饋排除",
+      "本輪未逐商家逐店查遍"
     ],
     "target": "候選分支，非正式站"
   }
